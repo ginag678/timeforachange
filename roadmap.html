@@ -1,0 +1,821 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A New You 2027 | Roadmap</title>
+<meta name="description" content="Turn your 2027 goals into a quarter-by-quarter plan.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Source+Sans+3:wght@400;600&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.56.0/dist/tabler-icons.min.css">
+<style>
+:root {
+  --page: #141D33;
+  --card: #1E2A44;
+  --card-2: #25335A;
+  --field: #18223A;
+  --field-line: #3A4868;
+  --line: rgba(201, 162, 39, 0.38);
+  --gold: #C9A227;
+  --gold-text: #E2C766;
+  --on-gold: #141D33;
+  --text: #F3EBD3;
+  --muted: #A3ABBF;
+  --warn: #F0A493;
+  --serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --sans: "Source Sans 3", "Segoe UI", Arial, sans-serif;
+  --radius: 10px;
+  --focus: 0 0 0 3px rgba(226, 199, 102, 0.6);
+  color-scheme: dark;
+}
+body[data-track="kid"] {
+  --page: #EAF1FF;
+  --card: #FFFFFF;
+  --card-2: #F4F7FF;
+  --field: #FFFFFF;
+  --field-line: #B9C8E6;
+  --line: rgba(27, 42, 78, 0.18);
+  --gold: #E0A400;
+  --gold-text: #8A5F00;
+  --on-gold: #1B2A4E;
+  --text: #1B2A4E;
+  --muted: #4A5878;
+  --warn: #B3261E;
+  --focus: 0 0 0 3px rgba(40, 81, 163, 0.45);
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--page); color: var(--text);
+  font-family: var(--sans); font-size: 17px; line-height: 1.6;
+  min-height: 100vh; display: flex; flex-direction: column;
+}
+body[data-track="kid"] { font-size: 18px; }
+h1, h2, h3 { font-family: var(--serif); font-weight: 600; line-height: 1.15; margin: 0; }
+body[data-track="kid"] h1, body[data-track="kid"] h2, body[data-track="kid"] h3 { font-weight: 700; }
+p { margin: 0; }
+a { color: var(--gold-text); }
+button, input, select, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; }
+:focus-visible { outline: none; box-shadow: var(--focus); border-radius: 6px; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+.topbar { position: sticky; top: 0; z-index: 20; background: var(--page); border-bottom: 1px solid var(--line); }
+.topbar-inner { max-width: 1080px; margin: 0 auto; padding: 12px 20px; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.wordmark { font-family: var(--serif); font-size: 26px; font-weight: 600; color: var(--text); text-decoration: none; display: flex; align-items: baseline; gap: 8px; }
+.wordmark span { color: var(--gold-text); font-size: 18px; letter-spacing: 0.04em; }
+.top-actions { display: flex; align-items: center; gap: 8px; }
+.btn {
+  display: inline-flex; align-items: center; gap: 8px; border: 1px solid var(--field-line); background: transparent;
+  border-radius: var(--radius); padding: 8px 14px; font-size: 15px; line-height: 1.2; text-decoration: none; color: var(--text);
+}
+.btn:hover { border-color: var(--gold); }
+.btn i { font-size: 18px; }
+.btn-gold { background: var(--gold); border-color: var(--gold); color: var(--on-gold); font-weight: 600; }
+.btn-quiet { border-color: transparent; color: var(--muted); }
+.btn-quiet:hover { color: var(--text); border-color: var(--field-line); }
+.btn[aria-current="page"] { color: var(--gold-text); border-color: transparent; font-weight: 600; }
+.initial { width: 30px; height: 30px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; background: var(--gold); color: var(--on-gold); font-weight: 600; font-size: 15px; flex-shrink: 0; }
+.person-chip { padding: 5px 12px 5px 5px; }
+details.menu { position: relative; }
+details.menu > summary { list-style: none; }
+details.menu > summary::-webkit-details-marker { display: none; }
+.menu-panel { position: absolute; right: 0; top: calc(100% + 6px); min-width: 240px; background: var(--card); border: 1px solid var(--field-line); border-radius: var(--radius); padding: 6px; display: flex; flex-direction: column; z-index: 30; }
+.menu-panel button, .menu-panel label, .menu-panel a { display: flex; align-items: center; gap: 10px; text-align: left; background: none; border: 0; padding: 10px 12px; border-radius: 8px; font-size: 15px; cursor: pointer; color: var(--text); text-decoration: none; }
+.menu-panel button:hover, .menu-panel label:hover, .menu-panel a:hover { background: var(--card-2); }
+.menu-panel .current { color: var(--gold-text); font-weight: 600; }
+.menu-note { font-size: 13px; color: var(--muted); padding: 6px 12px 8px; line-height: 1.45; }
+
+main { flex: 1; width: 100%; max-width: 1080px; margin: 0 auto; padding: 40px 20px 72px; }
+.hero { max-width: 760px; margin-bottom: 28px; }
+.hero h1 { font-size: clamp(38px, 6vw, 60px); }
+.hero p { color: var(--muted); margin-top: 10px; font-size: 18px; }
+.saved { color: var(--muted); font-size: 14px; display: inline-flex; gap: 6px; align-items: center; margin-top: 12px; }
+
+.warnings { border: 1px solid var(--warn); border-radius: 14px; padding: 16px 20px; margin: 8px 0 32px; }
+.warnings h2 { font-family: var(--sans); font-size: 17px; font-weight: 600; color: var(--warn); display: flex; gap: 8px; align-items: center; }
+.warnings ul { margin: 10px 0 0; padding-left: 22px; }
+.warnings li { margin-top: 6px; }
+
+.block { margin-top: 44px; }
+.block > h2 { font-size: clamp(30px, 4vw, 38px); }
+.block > .intro { color: var(--muted); margin-top: 6px; max-width: 66ch; }
+
+/* timeline */
+.legend { display: flex; flex-wrap: wrap; gap: 8px 22px; margin-top: 16px; color: var(--muted); font-size: 14px; }
+.legend span { display: inline-flex; align-items: center; gap: 8px; }
+.sw { width: 26px; height: 10px; border-radius: 5px; display: inline-block; }
+.sw.firm { background: var(--gold); }
+.sw.theme { border: 1px solid var(--gold); background: repeating-linear-gradient(135deg, rgba(201, 162, 39, 0.6) 0 3px, transparent 3px 7px); }
+.sw.habit { height: 0; border-top: 3px dashed var(--muted); border-radius: 0; }
+.sw.rev { width: 10px; height: 10px; border: 2px solid var(--gold); transform: rotate(45deg); border-radius: 1px; }
+.timeline { margin-top: 18px; border: 1px solid var(--line); border-radius: 14px; padding: 18px 20px 14px; background: var(--card); }
+.t-head { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.t-head div { padding: 0 6px 4px; border-left: 1px solid var(--line); }
+.t-head div:first-child { border-left: 0; padding-left: 0; }
+.t-head strong { font-family: var(--serif); font-size: 22px; font-weight: 600; display: flex; align-items: center; gap: 6px; }
+.t-head span { color: var(--muted); font-size: 13px; display: block; }
+.t-head .now strong { color: var(--gold-text); }
+.t-head strong, .q-head h3, .review strong, .setup-row h3 { font-variant-numeric: lining-nums; }
+.t-months { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); color: var(--muted); font-size: 12px; margin-top: 4px; padding-bottom: 6px; border-bottom: 1px solid var(--line); }
+.t-months span { padding-left: 2px; }
+.t-row { padding: 12px 0 10px; border-bottom: 1px solid var(--line); }
+.t-row:last-child { border-bottom: 0; }
+.t-label { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; margin-bottom: 7px; }
+.t-label strong { font-weight: 600; }
+.t-label .sub { color: var(--muted); font-size: 14px; }
+.t-label .flag { color: var(--warn); font-size: 14px; display: inline-flex; gap: 4px; align-items: center; }
+.bars { position: relative; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); height: 14px;
+  background-image: linear-gradient(var(--line), var(--line)), linear-gradient(var(--line), var(--line)), linear-gradient(var(--line), var(--line));
+  background-size: 1px 100%; background-repeat: no-repeat; background-position: 25% 0, 50% 0, 75% 0; }
+.cell.on.firm { background: var(--gold); }
+.cell.on.theme { background: repeating-linear-gradient(135deg, rgba(201, 162, 39, 0.6) 0 3px, transparent 3px 7px); border-top: 1px solid var(--gold); border-bottom: 1px solid var(--gold); }
+.cell.on.start { border-top-left-radius: 7px; border-bottom-left-radius: 7px; }
+.cell.on.theme.start { border-left: 1px solid var(--gold); }
+.cell.on.end { border-top-right-radius: 7px; border-bottom-right-radius: 7px; }
+.cell.on.theme.end { border-right: 1px solid var(--gold); }
+.bars.habit { height: 8px; }
+.bars.habit::after { content: ""; position: absolute; left: 0; right: 0; top: 2px; border-top: 3px dashed var(--muted); }
+.bars.rev-row { height: 16px; }
+.diamond { justify-self: end; align-self: center; width: 11px; height: 11px; border: 2px solid var(--gold); transform: rotate(45deg); margin-right: 3px; background: var(--card); }
+.t-row.bad .cell.on.firm { background: var(--warn); }
+.t-row.bad .cell.on.theme { border-color: var(--warn); }
+
+body[data-track="kid"] .cell.on { background: var(--jewel) !important; border: 0 !important; }
+body[data-track="kid"] .timeline { border-width: 2px; }
+
+/* goal setup */
+.setup { margin-top: 16px; display: flex; flex-direction: column; gap: 14px; }
+.setup-row { border: 1px solid var(--line); border-radius: 14px; padding: 16px 20px; background: var(--card); }
+.setup-row h3 { font-size: 24px; }
+.setup-row .sub { color: var(--muted); font-size: 14px; }
+.setup-grid { display: grid; grid-template-columns: 1fr 1fr 1.4fr; gap: 0 16px; }
+.q { margin-top: 14px; }
+.q-label { display: block; font-weight: 600; font-size: 15px; line-height: 1.35; }
+.q-hint { display: block; color: var(--muted); font-size: 14px; margin-top: 2px; }
+.deeper { display: block; color: var(--gold-text); font-size: 13px; font-weight: 600; margin-bottom: 2px; }
+.static { margin-top: 8px; padding: 9px 0; }
+input[type="text"], select, textarea { width: 100%; margin-top: 8px; background: var(--field); border: 1px solid var(--field-line); border-radius: var(--radius); padding: 10px 12px; font-size: 16px; line-height: 1.45; }
+textarea { min-height: 76px; resize: vertical; }
+input:focus, select:focus, textarea:focus { outline: none; border-color: var(--gold); box-shadow: var(--focus); }
+::placeholder { color: var(--muted); opacity: 0.8; }
+
+/* quarter planner */
+.quarters { display: flex; flex-direction: column; gap: 18px; margin-top: 18px; }
+.quarter { border: 1px solid var(--line); border-radius: 16px; padding: 20px 22px 22px; background: var(--card); }
+.quarter.firm { border-color: var(--gold); }
+.quarter.past { opacity: 0.78; }
+.q-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 16px; }
+.q-head h3 { font-size: 30px; display: flex; gap: 10px; align-items: center; }
+.q-head h3 i { font-size: 24px; color: var(--gold-text); }
+.q-head .range { color: var(--muted); font-size: 15px; }
+.tag { display: inline-block; font-size: 13px; font-weight: 600; padding: 3px 10px; border-radius: 999px; }
+.tag.firm { background: var(--gold); color: var(--on-gold); }
+.tag.theme { border: 1px solid var(--gold); color: var(--gold-text); }
+.tag.past { border: 1px solid var(--field-line); color: var(--muted); }
+.q-goal { padding: 14px 0; border-top: 1px solid var(--line); margin-top: 14px; }
+.q-goal:first-of-type { margin-top: 16px; }
+.q-goal h4 { margin: 0; font-family: var(--serif); font-size: 22px; font-weight: 600; display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: baseline; }
+.q-goal .note { color: var(--muted); font-size: 15px; margin-top: 2px; }
+.badge-start, .badge-end { font-family: var(--sans); font-size: 13px; font-weight: 600; padding: 2px 8px; border-radius: 999px; border: 1px solid var(--line); color: var(--gold-text); }
+.habits-line { margin-top: 16px; color: var(--muted); font-size: 15px; }
+.habits-line strong { color: var(--text); font-weight: 600; }
+.theme-list { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.theme-list span { border: 1px solid var(--line); border-radius: 999px; padding: 3px 12px; font-size: 14px; }
+.review-line { margin-top: 16px; display: flex; gap: 8px; align-items: center; color: var(--muted); font-size: 15px; }
+.review-line .diamond { justify-self: auto; margin: 0 4px 0 2px; }
+.prior-theme { margin-top: 10px; color: var(--muted); font-size: 15px; font-style: italic; }
+
+.helper { margin: 20px 0 0; padding: 14px 16px; border-radius: var(--radius); background: #FFF4CC; color: #4A3700; display: flex; gap: 12px; font-size: 16px; line-height: 1.5; max-width: 760px; }
+.helper i { font-size: 22px; flex-shrink: 0; margin-top: 1px; }
+.helper strong { display: block; font-weight: 600; }
+
+.reviews { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-top: 16px; }
+.review { border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; background: var(--card); }
+.review strong { display: block; font-family: var(--serif); font-size: 22px; font-weight: 600; }
+.review span { color: var(--muted); font-size: 15px; }
+.cal-row { margin-top: 16px; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+.cal-row p { color: var(--muted); font-size: 14px; max-width: 60ch; }
+
+.empty { border: 1px dashed var(--field-line); border-radius: 14px; padding: 22px; color: var(--muted); margin-top: 16px; }
+.people-pick { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 18px; }
+.person-btn { display: inline-flex; align-items: center; gap: 12px; padding: 8px 18px 8px 8px; background: var(--card); border: 1px solid var(--line); border-radius: 999px; }
+.person-btn:hover { border-color: var(--gold); }
+
+footer { border-top: 1px solid var(--line); }
+.footer-inner { max-width: 1080px; margin: 0 auto; padding: 20px; color: var(--muted); font-size: 14px; display: flex; flex-wrap: wrap; gap: 6px 24px; justify-content: space-between; }
+.toast { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); background: var(--gold); color: var(--on-gold); font-weight: 600; padding: 10px 18px; border-radius: 999px; z-index: 50; font-size: 15px; }
+
+
+@media (max-width: 560px) {
+  .topbar-inner { padding: 10px 14px; gap: 8px; }
+  .wordmark { font-size: 19px; white-space: nowrap; gap: 5px; }
+  .wordmark span { font-size: 15px; }
+  .top-actions { gap: 2px; }
+  .top-actions .btn { padding: 7px 8px; }
+  .top-actions .person-chip { padding: 4px; }
+  .top-actions .chip-name, .top-actions .nav-label { display: none; }
+}
+@media (max-width: 760px) {
+  .setup-grid { grid-template-columns: 1fr; }
+  .reviews { grid-template-columns: 1fr 1fr; }
+  .t-head strong { font-size: 18px; }
+  .t-head span { display: none; }
+  .t-months { font-size: 11px; }
+  .chip-name { display: none; }
+  .wordmark { font-size: 22px; }
+  .timeline { padding: 14px 12px 10px; }
+  .nav-journey span { display: none; }
+}
+@media print {
+  @page { size: letter landscape; margin: 0.5in; }
+  :root, html { color-scheme: light; background: #FFFFFF; }
+  body, body[data-track="kid"] { --page: #FFFFFF; --card: #FFFFFF; --text: #1B2A4E; --muted: #4A5878; --gold-text: #7A5C00; --line: rgba(27, 42, 78, 0.2); --field: #FFFFFF; --field-line: rgba(27, 42, 78, 0.3); background: #FFFFFF; color: #1B2A4E; font-size: 11pt; }
+  .topbar, footer, .no-print, .toast, .warnings, .setup-block { display: none !important; }
+  main { padding: 0; max-width: none; }
+  .timeline, .quarter, .cell, .diamond, .sw { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .quarter, .t-row { break-inside: avoid; }
+  textarea, input[type="text"] { border: 0; padding: 0; min-height: 0; resize: none; }
+}
+</style>
+</head>
+<body data-track="adult">
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="wordmark" href="index.html">A New You <span>2027</span></a>
+    <div class="top-actions" id="topActions"></div>
+  </div>
+</header>
+<main id="app" tabindex="-1"></main>
+<footer>
+  <div class="footer-inner">
+    <span>Based on a lesson from our church.</span>
+    <span>Your roadmap is saved in this browser along with your journey answers.</span>
+  </div>
+</footer>
+
+<script>
+(function () {
+  "use strict";
+
+  var J_KEY = "newYou2027.journey.v1";
+  var R_KEY = "newYou2027.roadmap.v1";
+  var D_KEY = "newYou2027.dashboard.v1";
+  var YEAR = 2027;
+  var MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+  var MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+  var TRACKS = { adult: "Adult", young: "Young adult", kid: "Kid" };
+  var AREA_NAMES = { spiritual: "Spiritual", physical: "Physical", mental: "Mental", emotional: "Emotional", relational: "Relational", financial: "Financial", purpose: "Purpose" };
+  var HABIT_AREAS = [["spiritual", "Spiritual"], ["physical", "Physical"], ["mental", "Mental"], ["financial", "Financial"], ["relational", "Relational"], ["emotional", "Emotional"]];
+  var JEWELS = ["#FFC93C", "#FF8A7A", "#3CC7B8", "#6FB2F2", "#B39CFF", "#7FD67F", "#FF9CC6", "#FFAE5C"];
+  var QUARTERS = [
+    { id: "Q1", label: "Q1", range: "January to March", season: "Winter", seasonIcon: "snowflake" },
+    { id: "Q2", label: "Q2", range: "April to June", season: "Spring", seasonIcon: "plant-2" },
+    { id: "Q3", label: "Q3", range: "July to September", season: "Summer", seasonIcon: "sun" },
+    { id: "Q4", label: "Q4", range: "October to December", season: "Fall", seasonIcon: "leaf" }
+  ];
+
+  /* ---------- Storage ---------- */
+  function readJSON(k) { try { return JSON.parse(window.localStorage.getItem(k) || "null"); } catch (e) { return null; } }
+  function validPerson(p) { return p && typeof p.id === "string" && typeof p.name === "string" && TRACKS.hasOwnProperty(p.track); }
+  var jdata, rdata, storageOK = true;
+  function loadAll() {
+    var j = readJSON(J_KEY);
+    jdata = (j && Array.isArray(j.people)) ? j : { version: 1, people: [], currentId: null };
+    jdata.people = jdata.people.filter(validPerson);
+    var r = readJSON(R_KEY);
+    rdata = (r && r.byPerson && typeof r.byPerson === "object") ? r : { version: 1, byPerson: {} };
+  }
+  var saveTimer = null;
+  function saveR() {
+    clearTimeout(saveTimer);
+    setSaved("Saving…");
+    saveTimer = setTimeout(function () {
+      try { window.localStorage.setItem(R_KEY, JSON.stringify(rdata)); storageOK = true; setSaved("Saved on this device"); }
+      catch (e) { storageOK = false; setSaved("Couldn’t save in this browser. Use Back up, then Export."); }
+    }, 350);
+  }
+  function setSaved(t) { var s = document.getElementById("savedText"); if (s) s.textContent = t; }
+  function setCurrent(id) {
+    var latest = readJSON(J_KEY) || jdata;
+    latest.currentId = id;
+    try { window.localStorage.setItem(J_KEY, JSON.stringify(latest)); } catch (e) {}
+    loadAll();
+    render();
+  }
+  function current() { return jdata.people.find(function (p) { return p.id === jdata.currentId; }) || null; }
+  function rFor(person) {
+    var r = rdata.byPerson[person.id];
+    if (!r || typeof r !== "object") r = rdata.byPerson[person.id] = {};
+    if (!r.goals || typeof r.goals !== "object") r.goals = {};
+    if (!r.themes || typeof r.themes !== "object") r.themes = {};
+    return r;
+  }
+  function rGoal(r, id) {
+    var g = r.goals[id];
+    if (!g || typeof g !== "object") g = r.goals[id] = {};
+    if (!g.m || typeof g.m !== "object") g.m = {};
+    return g;
+  }
+
+  /* ---------- Helpers ---------- */
+  function el(tag, props) {
+    var node = document.createElement(tag);
+    props = props || {};
+    Object.keys(props).forEach(function (k) {
+      var v = props[k];
+      if (v == null || v === false) return;
+      if (k === "class") node.className = v;
+      else if (k === "text") node.textContent = v;
+      else if (k === "style") node.setAttribute("style", v);
+      else if (k.slice(0, 2) === "on") node.addEventListener(k.slice(2), v);
+      else if (k === "value") node.value = v;
+      else if (v === true) node.setAttribute(k, "");
+      else node.setAttribute(k, v);
+    });
+    for (var i = 2; i < arguments.length; i++) append(node, arguments[i]);
+    return node;
+  }
+  function append(node, child) {
+    if (child == null || child === false) return;
+    if (Array.isArray(child)) { child.forEach(function (c) { append(node, c); }); return; }
+    node.appendChild(typeof child === "string" ? document.createTextNode(child) : child);
+  }
+  function icon(name) { return el("i", { class: "ti ti-" + name, "aria-hidden": "true" }); }
+  function txt(v) { return typeof v === "string" ? v.trim() : ""; }
+  function arr(v) { return Array.isArray(v) ? v.filter(function (x) { return typeof x === "string" && x.trim(); }) : []; }
+  function hasContent(v) {
+    if (v == null) return false;
+    if (typeof v === "string") return v.trim().length > 0;
+    if (Array.isArray(v)) return v.some(hasContent);
+    if (typeof v === "object") { for (var k in v) if (k !== "id" && hasContent(v[k])) return true; return false; }
+    return false;
+  }
+  function toast(msg) {
+    var old = document.querySelector(".toast"); if (old) old.remove();
+    var t = el("div", { class: "toast", role: "status" }, msg);
+    document.body.appendChild(t);
+    setTimeout(function () { t.remove(); }, 2400);
+  }
+  function A(person, step) { return (person.answers && person.answers[step]) || {}; }
+  function parseDate(v) {
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(v || "")) return null;
+    var p = v.split("-");
+    return { y: +p[0], m: +p[1] - 1, d: +p[2] };
+  }
+  function shortDate(v) { var d = parseDate(v); return d ? MON[d.m] + " " + d.d : ""; }
+  function lastSunday(y, m) { var d = new Date(y, m + 1, 0); d.setDate(d.getDate() - d.getDay()); return d; }
+  function sundayOnOrBefore(y, m, day) { var d = new Date(y, m, day); d.setDate(d.getDate() - d.getDay()); return d; }
+  function reviewDates() {
+    return [lastSunday(YEAR, 2), lastSunday(YEAR, 5), lastSunday(YEAR, 8), sundayOnOrBefore(YEAR, 11, 20)];
+  }
+  function longDate(d) { return d.toLocaleDateString(undefined, { weekday: "long", month: "long", day: "numeric" }); }
+  function currentQ() {
+    var n = new Date();
+    if (n.getFullYear() < YEAR) return 0;
+    if (n.getFullYear() > YEAR) return 3;
+    return Math.floor(n.getMonth() / 3);
+  }
+  function qState(qi) {
+    var c = currentQ();
+    if (qi < c) return "past";
+    if (qi <= c + 1) return "firm";
+    return "theme";
+  }
+
+  /* ---------- Goals model ---------- */
+  function goalsOf(person) {
+    var p = A(person, "plan");
+    var list = Array.isArray(p.goals) ? p.goals.filter(function (g) { return g && g.id && hasContent(g); }) : [];
+    return list.map(function (g, i) {
+      return { src: g, id: g.id, title: txt(g.what) || "Goal " + (i + 1) };
+    });
+  }
+  function buildModel(person) {
+    var kid = person.track === "kid";
+    var r = rFor(person);
+    var goals = goalsOf(person);
+    var byId = {};
+    goals.forEach(function (g) { byId[g.id] = g; });
+    goals.forEach(function (g) {
+      var rg = rGoal(r, g.id);
+      var d = parseDate(g.src.start);
+      g.noStart = false; g.outside = false;
+      if (kid) g.startM = rg.quarter ? QUARTERS.findIndex(function (q) { return q.id === rg.quarter; }) * 3 : 0;
+      else if (d && d.y === YEAR) g.startM = d.m;
+      else if (d && d.y < YEAR) g.startM = 0;
+      else if (d && d.y > YEAR) { g.startM = 11; g.outside = true; }
+      else if (rg.quarter) g.startM = QUARTERS.findIndex(function (q) { return q.id === rg.quarter; }) * 3;
+      else { g.startM = 0; g.noStart = true; }
+      var fq = QUARTERS.findIndex(function (q) { return q.id === rg.finish; });
+      g.endM = fq >= 0 ? fq * 3 + 2 : 11;
+      g.dep = g.src.dependsOn && byId[g.src.dependsOn] ? byId[g.src.dependsOn] : null;
+      g.area = AREA_NAMES[g.src.area] || "";
+      g.rg = rg;
+      g.problems = [];
+    });
+    var warnings = [];
+    if (!kid) {
+      goals.forEach(function (g) {
+        if (g.noStart) { g.problems.push("No start date"); warnings.push(g.title + " doesn’t have a start date yet, so it’s showing in Q1. Pick a start below."); }
+        if (g.outside) { g.problems.push("Starts after 2027"); warnings.push(g.title + " has a start date after 2027. Change it in Create a plan if that’s a typo."); }
+        if (g.endM < g.startM) { g.problems.push("Finishes before it starts"); warnings.push(g.title + " is set to finish before it starts. Pick a later finish below."); }
+        var seen = {}, cur = g, cycle = false;
+        while (cur && cur.dep) { if (seen[cur.id]) { cycle = true; break; } seen[cur.id] = true; cur = cur.dep; }
+        if (cycle) {
+          g.problems.push("Circular");
+          warnings.push(g.title + " is part of a loop where goals depend on each other. One of them has to go first. Change “depends on” in Create a plan.");
+        } else if (g.dep && g.startM < g.dep.startM) {
+          g.problems.push("Starts too early");
+          warnings.push(g.title + " starts in " + MONTHS[g.startM] + ", before " + g.dep.title + " (" + MONTHS[g.dep.startM] + "). It depends on that goal, so start it later or move the other one earlier.");
+        }
+      });
+    }
+    var order = [], seenO = {}, visiting = {};
+    function visit(g) {
+      if (seenO[g.id] || visiting[g.id]) return;
+      visiting[g.id] = true;
+      if (g.dep) visit(g.dep);
+      visiting[g.id] = false; seenO[g.id] = true; order.push(g);
+    }
+    goals.slice().sort(function (a, b) { return a.startM - b.startM; }).forEach(visit);
+    var habits = [];
+    if (kid) {
+      arr(A(person, "habits").kidHabits).forEach(function (h) { habits.push({ name: h, detail: "" }); });
+    } else {
+      var hs = A(person, "habits").habits || {};
+      HABIT_AREAS.forEach(function (ha) {
+        var x = hs[ha[0]];
+        if (x && txt(x.habit)) habits.push({ name: txt(x.habit), detail: txt(x.freq).toLowerCase(), area: ha[1] });
+      });
+    }
+    return { kid: kid, r: r, goals: order, warnings: warnings, habits: habits };
+  }
+
+  /* ---------- Export / import (same bundle as the journey page) ---------- */
+  function exportData() {
+    var stamp = new Date().toISOString().slice(0, 10);
+    var j = readJSON(J_KEY) || jdata, r = readJSON(R_KEY) || rdata;
+    var blob = new Blob([JSON.stringify({ app: "new-you-2027", exported: new Date().toISOString(), version: 3, people: j.people || [], roadmap: r, dashboard: readJSON(D_KEY) || { version: 1, byPerson: {} } }, null, 2)], { type: "application/json" });
+    var a = el("a", { href: URL.createObjectURL(blob), download: "new-you-2027-backup-" + stamp + ".json" });
+    document.body.appendChild(a); a.click();
+    setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 500);
+    toast("Backup downloaded");
+  }
+  function importData(file) {
+    var reader = new FileReader();
+    reader.onload = function () {
+      var parsed;
+      try { parsed = JSON.parse(reader.result); } catch (e) { toast("That file isn’t a backup from this site."); return; }
+      var incoming = parsed && Array.isArray(parsed.people) ? parsed.people.filter(validPerson) : [];
+      if (!incoming.length) { toast("No people found in that file."); return; }
+      var j = readJSON(J_KEY) || { version: 1, people: [], currentId: null };
+      if (!Array.isArray(j.people)) j.people = [];
+      incoming.forEach(function (p) {
+        p.name = String(p.name).slice(0, 40);
+        var idx = j.people.findIndex(function (q) { return q.id === p.id; });
+        if (idx >= 0) j.people[idx] = p; else j.people.push(p);
+      });
+      var r = readJSON(R_KEY) || { version: 1, byPerson: {} };
+      if (parsed.roadmap && parsed.roadmap.byPerson && typeof parsed.roadmap.byPerson === "object") {
+        Object.keys(parsed.roadmap.byPerson).forEach(function (id) { r.byPerson[id] = parsed.roadmap.byPerson[id]; });
+      }
+      var dsh = readJSON(D_KEY) || { version: 1, byPerson: {} };
+      if (!dsh.byPerson || typeof dsh.byPerson !== "object") dsh.byPerson = {};
+      if (parsed.dashboard && parsed.dashboard.byPerson && typeof parsed.dashboard.byPerson === "object") {
+        Object.keys(parsed.dashboard.byPerson).forEach(function (id) { dsh.byPerson[id] = parsed.dashboard.byPerson[id]; });
+      }
+      try { window.localStorage.setItem(J_KEY, JSON.stringify(j)); window.localStorage.setItem(R_KEY, JSON.stringify(r)); window.localStorage.setItem(D_KEY, JSON.stringify(dsh)); } catch (e) {}
+      loadAll(); render();
+      toast("Imported " + incoming.length + (incoming.length === 1 ? " person" : " people"));
+    };
+    reader.readAsText(file);
+  }
+
+  /* ---------- Calendar file for family reviews ---------- */
+  function pad(n) { return (n < 10 ? "0" : "") + n; }
+  function icsDate(d, h) { return d.getFullYear() + pad(d.getMonth() + 1) + pad(d.getDate()) + "T" + pad(h) + "0000"; }
+  function downloadReviews() {
+    var now = new Date();
+    var stamp = now.getUTCFullYear() + pad(now.getUTCMonth() + 1) + pad(now.getUTCDate()) + "T" + pad(now.getUTCHours()) + pad(now.getUTCMinutes()) + "00Z";
+    var names = ["Q1", "Q2", "Q3", "Q4"];
+    var lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//A New You 2027//Family reviews//EN", "CALSCALE:GREGORIAN", "METHOD:PUBLISH"];
+    reviewDates().forEach(function (d, i) {
+      lines.push("BEGIN:VEVENT",
+        "UID:new-you-2027-review-" + names[i].toLowerCase() + "@family",
+        "DTSTAMP:" + stamp,
+        "DTSTART:" + icsDate(d, 16),
+        "DTEND:" + icsDate(d, 17),
+        "SUMMARY:Family " + names[i] + " review: A New You 2027",
+        "DESCRIPTION:Open the roadmap together. What worked\\, what got in the way\\, and what to plan in detail for next quarter.",
+        "BEGIN:VALARM", "TRIGGER:-P1D", "ACTION:DISPLAY", "DESCRIPTION:Family review tomorrow", "END:VALARM",
+        "END:VEVENT");
+    });
+    lines.push("END:VCALENDAR");
+    var blob = new Blob([lines.join("\r\n") + "\r\n"], { type: "text/calendar" });
+    var a = el("a", { href: URL.createObjectURL(blob), download: "family-reviews-2027.ics" });
+    document.body.appendChild(a); a.click();
+    setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 500);
+    toast("Calendar file downloaded");
+  }
+
+  /* ---------- Top bar ---------- */
+  var app = document.getElementById("app");
+  var topActions = document.getElementById("topActions");
+  function renderTop(person) {
+    topActions.textContent = "";
+    append(topActions, el("a", { class: "btn btn-quiet nav-journey", href: "journey.html#/steps" }, icon("file-text"), el("span", {}, "Journey")));
+    append(topActions, el("a", { class: "btn", href: "roadmap.html", "aria-current": "page" }, icon("route"), el("span", { class: "chip-name" }, "Roadmap")));
+    append(topActions, el("a", { class: "btn btn-quiet", href: "dashboard.html", "aria-label": "Dashboard" }, icon("gauge"), el("span", { class: "chip-name" }, "Dashboard")));
+    if (person) {
+      var menu = el("details", { class: "menu" },
+        el("summary", { class: "btn person-chip", "aria-label": "Switch person (now " + person.name + ")" },
+          el("span", { class: "initial" }, person.name.charAt(0).toUpperCase()), el("span", { class: "chip-name" }, person.name)),
+        el("div", { class: "menu-panel" },
+          jdata.people.map(function (p) {
+            return el("button", { type: "button", class: p.id === person.id ? "current" : null, onclick: function () { menu.open = false; setCurrent(p.id); } },
+              el("span", { class: "initial" }, p.name.charAt(0).toUpperCase()), p.name);
+          }),
+          el("a", { href: "journey.html#/people" }, icon("user"), "Add or edit people")));
+      append(topActions, menu);
+    }
+    var fileInput = el("input", { type: "file", accept: "application/json,.json", class: "sr-only", id: "importFile",
+      onchange: function (e) { if (e.target.files[0]) importData(e.target.files[0]); e.target.value = ""; } });
+    var backup = el("details", { class: "menu" },
+      el("summary", { class: "btn", "aria-label": "Back up answers" }, icon("device-floppy"), el("span", { class: "chip-name" }, "Back up")),
+      el("div", { class: "menu-panel" },
+        el("button", { type: "button", onclick: function () { backup.open = false; exportData(); } }, icon("download"), "Export a backup file"),
+        el("label", { for: "importFile" }, icon("upload"), "Import a backup file"),
+        fileInput,
+        el("p", { class: "menu-note" }, "One backup file holds everyone’s journey answers, roadmaps, and check-ins from this browser.")));
+    append(topActions, backup);
+  }
+  document.addEventListener("click", function (e) {
+    Array.prototype.forEach.call(document.querySelectorAll("details.menu[open]"), function (m) { if (!m.contains(e.target)) m.open = false; });
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape") Array.prototype.forEach.call(document.querySelectorAll("details.menu[open]"), function (m) { m.open = false; });
+  });
+
+  /* ---------- Timeline ---------- */
+  function barRow(startM, endM, firmFrom, firmTo, jewel) {
+    var bars = el("div", { class: "bars", "aria-hidden": "true", style: jewel ? "--jewel:" + jewel : null });
+    for (var m = 0; m < 12; m++) {
+      var on = m >= startM && m <= endM;
+      var q = Math.floor(m / 3);
+      var cls = "cell";
+      if (on) {
+        cls += " on " + (q >= firmFrom && q <= firmTo ? "firm" : (q > firmTo ? "theme" : "firm"));
+        if (m === startM) cls += " start";
+        if (m === endM) cls += " end";
+      }
+      append(bars, el("span", { class: cls }));
+    }
+    return bars;
+  }
+  function renderTimeline(model) {
+    var c = currentQ();
+    var firmTo = Math.min(3, c + 1);
+    var box = el("div", { class: "timeline" });
+    var head = el("div", { class: "t-head" });
+    QUARTERS.forEach(function (q, i) {
+      append(head, el("div", { class: i === c ? "now" : null },
+        el("strong", {}, model.kid ? [icon(q.seasonIcon), q.season] : q.label),
+        el("span", {}, model.kid ? q.range : q.range)));
+    });
+    append(box, head);
+    var months = el("div", { class: "t-months", "aria-hidden": "true" });
+    MON.forEach(function (m) { append(months, el("span", {}, window.innerWidth < 560 ? m.charAt(0) : m)); });
+    append(box, months);
+
+    if (!model.goals.length) {
+      append(box, el("div", { class: "t-row" }, el("p", { class: "t-label" }, el("span", { class: "sub" }, "No goals yet. Add them in "), el("a", { href: "journey.html#/step/plan" }, model.kid ? "Make a plan" : "Create a plan"))));
+    }
+    model.goals.forEach(function (g, i) {
+      var bad = g.problems.length > 0;
+      var span = MON[g.startM] + " to " + MON[g.endM];
+      var label = el("div", { class: "t-label" },
+        el("strong", {}, g.title),
+        !model.kid && g.area ? el("span", { class: "sub" }, g.area) : null,
+        g.dep ? el("span", { class: "sub" }, "after " + g.dep.title) : null,
+        bad ? el("span", { class: "flag" }, icon("alert-triangle"), g.problems[0]) : null);
+      append(box, el("div", { class: "t-row" + (bad ? " bad" : ""), role: "group", "aria-label": g.title + ", " + span + (g.dep ? ", after " + g.dep.title : "") },
+        label, barRow(g.startM, g.endM, 0, firmTo, model.kid ? JEWELS[i % JEWELS.length] : null)));
+    });
+    model.habits.forEach(function (h) {
+      append(box, el("div", { class: "t-row", role: "group", "aria-label": "Habit all year: " + h.name },
+        el("div", { class: "t-label" }, el("strong", {}, h.name), el("span", { class: "sub" }, (h.detail ? h.detail + ", " : "") + "all year")),
+        el("div", { class: "bars habit", "aria-hidden": "true" })));
+    });
+    var rev = el("div", { class: "bars rev-row", "aria-hidden": "true" });
+    for (var m = 0; m < 12; m++) append(rev, m % 3 === 2 ? el("span", { class: "diamond" }) : el("span"));
+    append(box, el("div", { class: "t-row", role: "group", "aria-label": "Family reviews at the end of each " + (model.kid ? "season" : "quarter") },
+      el("div", { class: "t-label" }, el("strong", {}, model.kid ? "Family check-ins" : "Family reviews")), rev));
+    return box;
+  }
+
+  /* ---------- Goal setup (adults and young adults) ---------- */
+  function renderSetup(model) {
+    var wrap = el("div", { class: "setup" });
+    model.goals.forEach(function (g) {
+      var rg = g.rg;
+      var startField;
+      if (parseDate(g.src.start)) {
+        startField = el("div", { class: "q" }, el("span", { class: "q-label" }, "Starts"),
+          el("p", { class: "static" }, shortDate(g.src.start) + ", ", el("a", { href: "journey.html#/step/plan" }, "change in Create a plan")));
+      } else {
+        var sel = el("select", { id: "start-" + g.id, onchange: function (e) { rg.quarter = e.target.value; saveR(); render(); } },
+          el("option", { value: "" }, "Pick a quarter"),
+          QUARTERS.map(function (q) { var o = el("option", { value: q.id }, q.label + ": " + q.range); if (rg.quarter === q.id) o.selected = true; return o; }));
+        startField = el("div", { class: "q" }, el("label", { class: "q-label", for: "start-" + g.id }, "Starts"), sel);
+      }
+      var fin = el("select", { id: "fin-" + g.id, onchange: function (e) { rg.finish = e.target.value; saveR(); render(); } },
+        el("option", { value: "" }, "Ongoing all year"),
+        QUARTERS.map(function (q) { var o = el("option", { value: q.id }, "Done by end of " + q.label); if (rg.finish === q.id) o.selected = true; return o; }));
+      var working = el("input", { type: "text", id: "work-" + g.id, value: rg.working || "", placeholder: "Followed the budget three months in a row",
+        oninput: function (e) { rg.working = e.target.value; saveR(); } });
+      append(wrap, el("div", { class: "setup-row" },
+        el("h3", {}, g.title),
+        el("p", { class: "sub" }, [g.area ? g.area + " goal" : "", g.dep ? "after " + g.dep.title : ""].filter(Boolean).join(", ")),
+        el("div", { class: "setup-grid" },
+          startField,
+          el("div", { class: "q" }, el("label", { class: "q-label", for: "fin-" + g.id }, "Finishes"), fin),
+          el("div", { class: "q" }, el("span", { class: "deeper" }, "Going deeper"),
+            el("label", { class: "q-label", for: "work-" + g.id }, "You’ll know it’s working when…"), working))));
+    });
+    return wrap;
+  }
+
+  /* ---------- Quarter by quarter ---------- */
+  function renderQuarters(model, person) {
+    var wrap = el("div", { class: "quarters" });
+    var dates = reviewDates();
+    var acts = A(person, "act").actions || {};
+    QUARTERS.forEach(function (q, qi) {
+      var state = model.kid ? "firm" : qState(qi);
+      var first = qi * 3, last = qi * 3 + 2;
+      var active = model.goals.filter(function (g) { return g.startM <= last && g.endM >= first; });
+      var tagText = model.kid ? null : (state === "firm" ? "Detailed plan" : state === "theme" ? "Theme" : "Past quarter");
+      var card = el("section", { class: "quarter " + state, "aria-labelledby": "qh-" + q.id },
+        el("div", { class: "q-head" },
+          el("h3", { id: "qh-" + q.id }, model.kid ? [icon(q.seasonIcon), q.season] : q.label + ": " + q.range),
+          tagText ? el("span", { class: "tag " + state }, tagText) : el("span", { class: "range" }, q.range)));
+
+      if (model.kid) {
+        if (!active.length) append(card, el("p", { class: "habits-line" }, "No goals yet."));
+        active.forEach(function (g) {
+          var rg = g.rg;
+          var body;
+          if (qi === 0) {
+            var act = acts[g.id] || {};
+            body = el("div", {},
+              txt(g.src.doIt) ? el("p", { class: "note" }, "What I’ll do: " + txt(g.src.doIt)) : null,
+              txt(act.first) ? el("p", { class: "note" }, "First step: " + txt(act.first)) : null,
+              el("label", { class: "q-label", for: "m-" + g.id + "-Q1", style: "margin-top:10px" }, "Anything else this winter?"),
+              el("input", { type: "text", id: "m-" + g.id + "-Q1", value: rg.m.Q1 || "", oninput: function (e) { rg.m.Q1 = e.target.value; saveR(); } }));
+          } else {
+            body = el("div", {},
+              el("label", { class: "q-label", for: "m-" + g.id + "-" + q.id, style: "margin-top:6px" }, "This " + q.season.toLowerCase() + " I’ll…"),
+              el("input", { type: "text", id: "m-" + g.id + "-" + q.id, value: rg.m[q.id] || "", placeholder: "One small next step",
+                oninput: function (e) { rg.m[q.id] = e.target.value; saveR(); } }));
+          }
+          append(card, el("div", { class: "q-goal" }, el("h4", {}, g.title), body));
+        });
+      } else if (state === "theme") {
+        var themeId = "theme-" + q.id;
+        append(card, el("p", { class: "habits-line" }, "You’ll plan this quarter in detail at your " + QUARTERS[qi - 2 >= 0 ? qi - 2 : 0].label + " review. For now, name the theme."));
+        append(card, el("div", { class: "q" },
+          el("label", { class: "q-label", for: themeId }, "Theme for " + q.label),
+          el("textarea", { id: themeId, rows: 2, value: model.r.themes[q.id] || "", placeholder: qi === 2 ? "Keep the budget going and start saving for a family trip" : "Finish strong and plan for 2028",
+            oninput: function (e) { model.r.themes[q.id] = e.target.value; saveR(); } })));
+        if (active.length) append(card, el("div", { class: "theme-list" }, active.map(function (g) { return el("span", {}, g.title); })));
+      } else {
+        if (txt(model.r.themes[q.id])) append(card, el("p", { class: "prior-theme" }, "Your theme: " + txt(model.r.themes[q.id])));
+        if (!active.length) append(card, el("p", { class: "habits-line" }, "No goals are active this quarter."));
+        active.forEach(function (g, gi) {
+          var rg = g.rg;
+          var startsHere = g.startM >= first && g.startM <= last;
+          var endsHere = rg.finish === q.id;
+          var act = acts[g.id] || {};
+          var notes = [];
+          if (startsHere && parseDate(g.src.start)) notes.push("Starts " + shortDate(g.src.start) + ".");
+          if (startsHere && txt(act.first)) notes.push("First action: " + txt(act.first) + (shortDate(act.by) ? " by " + shortDate(act.by) : "") + ".");
+          var id = "m-" + g.id + "-" + q.id;
+          append(card, el("div", { class: "q-goal" },
+            el("h4", {}, g.title, startsHere ? el("span", { class: "badge-start" }, "Starts this quarter") : null, endsHere ? el("span", { class: "badge-end" }, "Finish line") : null),
+            notes.length ? el("p", { class: "note" }, notes.join(" ")) : null,
+            el("label", { class: "q-label", for: id, style: "margin-top:10px" }, "By the end of " + MONTHS[last] + ", I will have…"),
+            state === "past"
+              ? el("p", { class: "static" }, txt(rg.m[q.id]) || "Nothing written for this quarter.")
+              : el("textarea", { id: id, rows: 2, value: rg.m[q.id] || "", placeholder: gi > 0 ? null : (startsHere ? "Tracked every expense for two months" : "Kept it going and taken the next step"),
+                  oninput: function (e) { rg.m[q.id] = e.target.value; saveR(); } })));
+        });
+      }
+      if (model.habits.length && state !== "past") {
+        append(card, el("p", { class: "habits-line" }, el("strong", {}, model.kid ? "Every day: " : "Habits all quarter: "),
+          model.habits.map(function (h) { return h.name + (h.detail ? " (" + h.detail + ")" : ""); }).join(", ")));
+      }
+      append(card, el("p", { class: "review-line" }, el("span", { class: "diamond", "aria-hidden": "true" }),
+        (model.kid ? "Family check-in: " : "Family review: ") + longDate(dates[qi])));
+      append(wrap, card);
+    });
+    return wrap;
+  }
+
+  /* ---------- Page ---------- */
+  function renderPicker() {
+    document.body.dataset.track = "adult";
+    renderTop(null);
+    app.textContent = "";
+    append(app, el("section", { class: "hero" },
+      el("h1", {}, "Whose roadmap?"),
+      el("p", {}, jdata.people.length ? "Pick a person. Their roadmap is built from their journey answers." : "No one has started a journey in this browser yet.")));
+    if (jdata.people.length) {
+      append(app, el("div", { class: "people-pick" }, jdata.people.map(function (p) {
+        return el("button", { type: "button", class: "person-btn", onclick: function () { setCurrent(p.id); } },
+          el("span", { class: "initial" }, p.name.charAt(0).toUpperCase()), el("span", {}, p.name));
+      })));
+    } else {
+      append(app, el("a", { class: "btn btn-gold", href: "journey.html" }, "Start a journey"));
+    }
+  }
+
+  function render() {
+    var person = current();
+    if (!person) { renderPicker(); return; }
+    var model = buildModel(person);
+    document.body.dataset.track = person.track;
+    renderTop(person);
+    app.textContent = "";
+    var kid = model.kid;
+
+    append(app, el("section", { class: "hero" },
+      el("h1", {}, person.name + (kid ? "’s year map" : "’s 2027 roadmap")),
+      el("p", {}, kid
+        ? "Your goals for each season of 2027, from winter to fall. Add one small next step for each season."
+        : "Your goals laid out across the year. The next two quarters are planned in detail. Later quarters get a theme, and you fill in the details at each family review."),
+      el("p", { class: "saved no-print", role: "status" }, icon("device-floppy"), el("span", { id: "savedText" }, "Changes save on this device"))));
+
+    if (kid) {
+      append(app, el("aside", { class: "helper no-print" }, icon("heart-handshake"),
+        el("div", {}, el("strong", {}, "For the grown-up helping"),
+          "Help them pick one small next step for each season. At each family check-in, look at this page together and celebrate what they did.")));
+    }
+
+    if (model.warnings.length) {
+      append(app, el("section", { class: "warnings no-print", role: "alert" },
+        el("h2", {}, icon("alert-triangle"), "Check the order"),
+        el("ul", {}, model.warnings.map(function (w) { return el("li", {}, w); }))));
+    }
+
+    var at = el("section", { class: "block" },
+      el("h2", {}, kid ? "My year at a glance" : "The year at a glance"),
+      kid ? null : el("div", { class: "legend" },
+        el("span", {}, el("i", { class: "sw firm" }), "Planned in detail"),
+        el("span", {}, el("i", { class: "sw theme" }), "Theme for now"),
+        el("span", {}, el("i", { class: "sw habit" }), "Habit, all year"),
+        el("span", {}, el("i", { class: "sw rev" }), "Family review")),
+      renderTimeline(model));
+    append(app, at);
+
+    if (!kid && model.goals.length) {
+      append(app, el("section", { class: "block setup-block" },
+        el("h2", {}, "Set up your goals"),
+        el("p", { class: "intro" }, "Start dates and “depends on” come from Create a plan. Here you choose when each goal finishes and how you’ll know it’s working."),
+        renderSetup(model)));
+    }
+
+    append(app, el("section", { class: "block" },
+      el("h2", {}, kid ? "Season by season" : "Quarter by quarter"),
+      el("p", { class: "intro" }, kid ? "Winter is what you already planned. Spring, summer, and fall are your next steps."
+        : "Write what each goal will look like by the end of the quarter. These become the check points on your dashboard."),
+      renderQuarters(model, person)));
+
+    var dates = reviewDates();
+    append(app, el("section", { class: "block no-print" },
+      el("h2", {}, kid ? "Family check-ins" : "Family reviews"),
+      el("p", { class: "intro" }, kid ? "At the end of each season, sit down together: what went well, what was hard, and what\u2019s next."
+        : "Sit down together at the end of each quarter: what worked, what got in the way, and what to plan in detail next."),
+      el("div", { class: "reviews" }, QUARTERS.map(function (q, i) {
+        return el("div", { class: "review" }, el("strong", {}, kid ? q.season : q.label + " review"), el("span", {}, longDate(dates[i])));
+      })),
+      el("div", { class: "cal-row" },
+        el("button", { type: "button", class: "btn btn-gold", onclick: downloadReviews }, icon("calendar-plus"), "Add to my calendar"),
+        el("button", { type: "button", class: "btn", onclick: function () { window.print(); } }, icon("file-text"), "Print the roadmap"),
+        el("p", {}, "The calendar file adds all four reviews at 4:00 PM with a reminder the day before. You can change the times in your calendar."))));
+  }
+
+  loadAll();
+  render();
+  window.addEventListener("storage", function (e) {
+    if (e.key === J_KEY || e.key === R_KEY) {
+      var a = document.activeElement;
+      if (a && (a.tagName === "INPUT" || a.tagName === "TEXTAREA")) return;
+      loadAll(); render();
+    }
+  });
+})();
+</script>
+</body>
+</html>

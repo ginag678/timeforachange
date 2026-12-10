@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A New You 2027 | Time for a change</title>
+<meta name="description" content="Our family's 2027 vision, plan, and goals.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Source+Sans+3:wght@400;600&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.56.0/dist/tabler-icons.min.css">
+<style>
+:root {
+  --page: #141D33;
+  --card: #1E2A44;
+  --card-2: #25335A;
+  --field-line: #3A4868;
+  --line: rgba(201, 162, 39, 0.38);
+  --gold: #C9A227;
+  --gold-text: #E2C766;
+  --on-gold: #141D33;
+  --text: #F3EBD3;
+  --muted: #A3ABBF;
+  --serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --sans: "Source Sans 3", "Segoe UI", Arial, sans-serif;
+  --radius: 10px;
+  --focus: 0 0 0 3px rgba(226, 199, 102, 0.6);
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--page); color: var(--text);
+  font-family: var(--sans); font-size: 17px; line-height: 1.6;
+  min-height: 100vh; display: flex; flex-direction: column;
+}
+h1, h2, h3 { font-family: var(--serif); font-weight: 600; line-height: 1.12; margin: 0; }
+p { margin: 0; }
+a { color: var(--gold-text); }
+:focus-visible { outline: none; box-shadow: var(--focus); border-radius: 6px; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+.topbar { border-bottom: 1px solid var(--line); }
+.topbar-inner { max-width: 1080px; margin: 0 auto; padding: 14px 20px; display: flex; align-items: center; justify-content: space-between; }
+.wordmark { font-family: var(--serif); font-size: 26px; font-weight: 600; color: var(--text); text-decoration: none; display: flex; align-items: baseline; gap: 8px; }
+.wordmark span { color: var(--gold-text); font-size: 18px; letter-spacing: 0.04em; }
+
+.btn {
+  display: inline-flex; align-items: center; gap: 8px; text-decoration: none;
+  border: 1px solid var(--field-line); border-radius: var(--radius); padding: 9px 16px;
+  font: inherit; font-size: 16px; line-height: 1.2; color: var(--text); background: transparent; cursor: pointer;
+}
+.btn:hover { border-color: var(--gold); }
+.btn i { font-size: 18px; }
+.btn-gold { background: var(--gold); border-color: var(--gold); color: var(--on-gold); font-weight: 600; padding: 12px 22px; font-size: 17px; }
+.btn-gold:hover { filter: brightness(1.07); }
+
+main { flex: 1; width: 100%; max-width: 1080px; margin: 0 auto; padding: 0 20px 72px; }
+
+.hero {
+  display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 48px; align-items: end;
+  padding: 64px 0 56px; border-bottom: 1px solid var(--line);
+}
+.hero h1 { font-size: clamp(52px, 8.5vw, 104px); letter-spacing: -0.01em; }
+.hero .lede { font-family: var(--serif); font-size: clamp(22px, 2.6vw, 28px); line-height: 1.35; margin-top: 22px; max-width: 30ch; }
+.hero .lede-sub { color: var(--muted); margin-top: 14px; max-width: 46ch; }
+.hero-actions { margin-top: 30px; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+
+.arch {
+  position: relative; justify-self: end; width: 100%; max-width: 330px; aspect-ratio: 3 / 4;
+  border: 1px solid var(--gold); border-radius: 50% 50% 14px 14px / 110px 110px 14px 14px;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 40px 28px 28px;
+  background: var(--card);
+}
+.arch::before {
+  content: ""; position: absolute; inset: 8px; pointer-events: none;
+  border: 1px solid var(--line); border-radius: 50% 50% 9px 9px / 102px 102px 9px 9px;
+}
+.arch blockquote { margin: 0; font-family: var(--serif); font-style: italic; font-weight: 500; font-size: 25px; line-height: 1.4; }
+.arch cite { display: block; margin-top: 16px; font-style: normal; color: var(--gold-text); font-size: 15px; font-weight: 600; }
+
+.section { padding-top: 56px; }
+.section h2 { font-size: clamp(32px, 4vw, 42px); }
+.section .intro { color: var(--muted); margin-top: 8px; max-width: 60ch; }
+
+.device-list { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 20px; }
+.person {
+  display: inline-flex; align-items: center; gap: 12px; padding: 8px 18px 8px 8px;
+  background: var(--card); border: 1px solid var(--line); border-radius: 999px; color: var(--text);
+  font: inherit; cursor: pointer; text-align: left;
+}
+.person:hover { border-color: var(--gold); }
+.initial { width: 38px; height: 38px; border-radius: 50%; background: var(--gold); color: var(--on-gold); display: inline-flex; align-items: center; justify-content: center; font-family: var(--serif); font-weight: 600; font-size: 20px; }
+.person strong { display: block; font-weight: 600; line-height: 1.2; }
+.person span.meta { color: var(--muted); font-size: 14px; }
+
+.phases { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; margin-top: 28px; border-top: 1px solid var(--line); }
+.phase { padding: 24px 28px 8px 0; }
+.phase + .phase { padding-left: 28px; border-left: 1px solid var(--line); }
+.phase .when { color: var(--gold-text); font-weight: 600; font-size: 15px; }
+.phase h3 { font-size: 30px; margin-top: 6px; }
+.phase p { color: var(--muted); margin-top: 8px; }
+.phase .go { margin-top: 16px; display: inline-flex; align-items: center; gap: 6px; font-weight: 600; text-decoration: none; }
+.phase .go:hover { text-decoration: underline; }
+.phase .later { margin-top: 16px; display: inline-block; color: var(--muted); font-size: 15px; font-style: italic; }
+
+.steps { list-style: none; padding: 0; margin: 24px 0 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 40px; }
+.steps li { border-top: 1px solid var(--line); }
+.steps a { display: flex; align-items: baseline; gap: 18px; padding: 16px 4px; text-decoration: none; color: var(--text); }
+.steps a:hover .t { color: var(--gold-text); }
+.steps .n { font-family: var(--serif); color: var(--gold-text); font-size: 24px; width: 2.6em; flex-shrink: 0; }
+.steps .t { font-family: var(--serif); font-size: 24px; font-weight: 600; line-height: 1.2; }
+.steps .s { display: block; font-family: var(--sans); font-size: 15px; color: var(--muted); font-weight: 400; margin-top: 2px; }
+
+.privacy { display: flex; gap: 12px; margin-top: 56px; padding: 18px 20px; border: 1px solid var(--line); border-radius: 14px; max-width: 720px; color: var(--muted); }
+.privacy i { color: var(--gold-text); font-size: 22px; flex-shrink: 0; margin-top: 1px; }
+.privacy strong { color: var(--text); font-weight: 600; display: block; }
+
+footer { border-top: 1px solid var(--line); }
+.footer-inner { max-width: 1080px; margin: 0 auto; padding: 20px; color: var(--muted); font-size: 14px; display: flex; flex-wrap: wrap; gap: 6px 24px; justify-content: space-between; }
+
+@media (max-width: 820px) {
+  .hero { grid-template-columns: 1fr; gap: 36px; padding-top: 44px; }
+  .arch { justify-self: start; max-width: 300px; aspect-ratio: auto; min-height: 290px; padding-top: 64px; }
+  .phases { grid-template-columns: 1fr; }
+  .phase, .phase + .phase { padding: 22px 0 8px; border-left: 0; }
+  .phase + .phase { border-top: 1px solid var(--line); }
+  .steps { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="wordmark" href="index.html">A New You <span>2027</span></a>
+    <a class="btn" href="journey.html">Open the journey</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div>
+      <h1>Time for a change</h1>
+      <p class="lede">A new calendar doesn’t make a new you. New thinking, new decisions, and new actions do.</p>
+      <p class="lede-sub">This is our family’s place to ask God for direction, write our vision for 2027, make a plan, and come back all year to see how we’re growing.</p>
+      <div class="hero-actions">
+        <a class="btn btn-gold" id="mainAction" href="journey.html"><i class="ti ti-pencil" aria-hidden="true"></i>Start your journey</a>
+      </div>
+    </div>
+    <figure class="arch" style="margin:0">
+      <blockquote>Write the vision, and make it plain on tablets, that he who runs may read it.</blockquote>
+      <cite>Habakkuk 2:2 (WEB)</cite>
+    </figure>
+  </section>
+
+  <section class="section" id="onDevice" hidden>
+    <h2>Pick up where you left off</h2>
+    <p class="intro">These journeys are saved in this browser.</p>
+    <div class="device-list" id="deviceList"></div>
+  </section>
+
+  <section class="section">
+    <h2>How the year works</h2>
+    <p class="intro">Three parts, in order. Each one builds on the answers from the one before.</p>
+    <div class="phases">
+      <div class="phase">
+        <span class="when">Now through January</span>
+        <h3>Write it</h3>
+        <p>Work through eight steps from the lesson: pray, picture the year, set goals, and name what has to change.</p>
+        <a class="go" href="journey.html">Open the journey <i class="ti ti-chevron-right" aria-hidden="true"></i></a>
+      </div>
+      <div class="phase">
+        <span class="when">January, then each quarter</span>
+        <h3>Plan it</h3>
+        <p>Turn goals into a roadmap: what starts first, what waits on something else, and what each quarter looks like.</p>
+        <a class="go" href="roadmap.html">Open the roadmap <i class="ti ti-chevron-right" aria-hidden="true"></i></a>
+      </div>
+      <div class="phase">
+        <span class="when">All year</span>
+        <h3>Track it</h3>
+        <p>Check in on habits, see which goals are on track, and sit down together each quarter to adjust.</p>
+        <a class="go" href="dashboard.html">Open the dashboard <i class="ti ti-chevron-right" aria-hidden="true"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>The eight steps</h2>
+    <p class="intro">Start with any step. Kids get their own version with simpler words and a badge for each step.</p>
+    <ol class="steps">
+      <li><a href="journey.html#/step/ask"><span class="n" aria-hidden="true">I</span><span class="t">Ask God<span class="s">Seek his direction</span></span></a></li>
+      <li><a href="journey.html#/step/vision"><span class="n" aria-hidden="true">II</span><span class="t">Write the vision<span class="s">Get clear about where you’re going</span></span></a></li>
+      <li><a href="journey.html#/step/plan"><span class="n" aria-hidden="true">III</span><span class="t">Create a plan<span class="s">Turn your vision into a strategy</span></span></a></li>
+      <li><a href="journey.html#/step/act"><span class="n" aria-hidden="true">IV</span><span class="t">Act on your plan<span class="s">Put your faith to work</span></span></a></li>
+      <li><a href="journey.html#/step/obstacles"><span class="n" aria-hidden="true">V</span><span class="t">Remove the obstacles<span class="s">Name what’s holding you back</span></span></a></li>
+      <li><a href="journey.html#/step/mind"><span class="n" aria-hidden="true">VI</span><span class="t">Change your thinking<span class="s">Renew your mind</span></span></a></li>
+      <li><a href="journey.html#/step/habits"><span class="n" aria-hidden="true">VII</span><span class="t">Establish new habits<span class="s">Build the discipline to keep going</span></span></a></li>
+      <li><a href="journey.html#/step/people"><span class="n" aria-hidden="true">VIII</span><span class="t">Get the right people around you<span class="s">Build your support system</span></span></a></li>
+    </ol>
+  </section>
+
+  <p class="privacy"><i class="ti ti-lock" aria-hidden="true"></i>
+    <span><strong>Your answers stay on your device.</strong>Nothing you type is saved to this website. It stays in the browser where you typed it. Use Back up on the journey page to save a copy or move it to another device.</span>
+  </p>
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <span>Based on a lesson from our church.</span>
+    <span>Scripture quotations are from the World English Bible, which is in the public domain.</span>
+  </div>
+</footer>
+
+<script>
+(function () {
+  "use strict";
+  var KEY = "newYou2027.journey.v1";
+  var STEP_IDS = ["ask", "vision", "plan", "act", "obstacles", "mind", "habits", "people"];
+  var TRACK_LABELS = { adult: "Adult", young: "Young adult", kid: "Kid" };
+  var data;
+  try { data = JSON.parse(window.localStorage.getItem(KEY) || "null"); } catch (e) { data = null; }
+  if (!data || !Array.isArray(data.people) || !data.people.length) return;
+
+  var people = data.people.filter(function (p) {
+    return p && typeof p.id === "string" && typeof p.name === "string" && TRACK_LABELS.hasOwnProperty(p.track);
+  });
+  if (!people.length) return;
+
+  var list = document.getElementById("deviceList");
+  people.forEach(function (p) {
+    var done = STEP_IDS.filter(function (id) { return p.done && p.done[id]; }).length;
+    var btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "person";
+    var init = document.createElement("span");
+    init.className = "initial";
+    init.textContent = p.name.charAt(0).toUpperCase();
+    var text = document.createElement("span");
+    var name = document.createElement("strong");
+    name.textContent = p.name;
+    var meta = document.createElement("span");
+    meta.className = "meta";
+    meta.textContent = TRACK_LABELS[p.track] + ", " + done + " of 8 steps";
+    text.appendChild(name);
+    text.appendChild(meta);
+    btn.appendChild(init);
+    btn.appendChild(text);
+    btn.addEventListener("click", function () {
+      data.currentId = p.id;
+      try { window.localStorage.setItem(KEY, JSON.stringify(data)); } catch (e) {}
+      window.location.href = "journey.html#/steps";
+    });
+    list.appendChild(btn);
+  });
+  document.getElementById("onDevice").hidden = false;
+
+  var main = document.getElementById("mainAction");
+  main.lastChild.textContent = "Continue your journey";
+  main.href = "journey.html#/people";
+})();
+</script>
+</body>
+</html>

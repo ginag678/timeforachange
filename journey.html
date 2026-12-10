@@ -1,0 +1,1776 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A New You 2027 | Journey</title>
+<meta name="description" content="Work through eight steps to write your 2027 vision and plan.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Source+Sans+3:wght@400;600&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.56.0/dist/tabler-icons.min.css">
+<style>
+:root {
+  --page: #141D33;
+  --card: #1E2A44;
+  --card-2: #25335A;
+  --field: #18223A;
+  --field-line: #3A4868;
+  --line: rgba(201, 162, 39, 0.38);
+  --gold: #C9A227;
+  --gold-text: #E2C766;
+  --on-gold: #141D33;
+  --text: #F3EBD3;
+  --muted: #A3ABBF;
+  --danger: #F0A493;
+  --serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --sans: "Source Sans 3", "Segoe UI", Arial, sans-serif;
+  --radius: 10px;
+  --focus: 0 0 0 3px rgba(226, 199, 102, 0.6);
+  color-scheme: dark;
+}
+body[data-track="kid"] {
+  --page: #EAF1FF;
+  --card: #FFFFFF;
+  --card-2: #F4F7FF;
+  --field: #FFFFFF;
+  --field-line: #B9C8E6;
+  --line: rgba(27, 42, 78, 0.18);
+  --gold: #E0A400;
+  --gold-text: #8A5F00;
+  --on-gold: #1B2A4E;
+  --text: #1B2A4E;
+  --muted: #4A5878;
+  --danger: #B3261E;
+  --focus: 0 0 0 3px rgba(40, 81, 163, 0.45);
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--text);
+  font-family: var(--sans);
+  font-size: 17px;
+  line-height: 1.6;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+body[data-track="kid"] { font-size: 18px; }
+h1, h2, h3 { font-family: var(--serif); font-weight: 600; line-height: 1.15; margin: 0; }
+body[data-track="kid"] h1, body[data-track="kid"] h2, body[data-track="kid"] h3 { font-weight: 700; }
+p { margin: 0; }
+button, input, select, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; }
+a { color: var(--gold-text); }
+:focus-visible { outline: none; box-shadow: var(--focus); border-radius: 6px; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+
+.topbar {
+  position: sticky; top: 0; z-index: 20;
+  background: var(--page);
+  border-bottom: 1px solid var(--line);
+}
+.topbar-inner {
+  max-width: 1080px; margin: 0 auto; padding: 12px 20px;
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+}
+.wordmark { font-family: var(--serif); font-size: 26px; font-weight: 600; text-decoration: none; color: var(--text); display: flex; align-items: baseline; gap: 8px; }
+.wordmark span { color: var(--gold-text); font-size: 18px; letter-spacing: 0.04em; }
+.top-actions { display: flex; align-items: center; gap: 8px; }
+.btn {
+  display: inline-flex; align-items: center; gap: 8px;
+  border: 1px solid var(--field-line); background: transparent;
+  border-radius: var(--radius); padding: 8px 14px; font-size: 15px; line-height: 1.2;
+  text-decoration: none; color: var(--text);
+}
+.btn:hover { border-color: var(--gold); }
+.btn i { font-size: 18px; }
+.btn-gold { background: var(--gold); border-color: var(--gold); color: var(--on-gold); font-weight: 600; }
+.btn-gold:hover { filter: brightness(1.07); }
+.btn-quiet { border-color: transparent; color: var(--muted); }
+.btn-quiet:hover { color: var(--text); border-color: var(--field-line); }
+.btn-danger { border-color: var(--danger); color: var(--danger); }
+.person-chip { padding: 5px 12px 5px 5px; }
+.initial {
+  width: 30px; height: 30px; border-radius: 50%;
+  display: inline-flex; align-items: center; justify-content: center;
+  background: var(--gold); color: var(--on-gold); font-weight: 600; font-size: 15px; flex-shrink: 0;
+}
+details.menu { position: relative; }
+details.menu > summary { list-style: none; }
+details.menu > summary::-webkit-details-marker { display: none; }
+.menu-panel {
+  position: absolute; right: 0; top: calc(100% + 6px); min-width: 240px;
+  background: var(--card); border: 1px solid var(--field-line); border-radius: var(--radius);
+  padding: 6px; display: flex; flex-direction: column; z-index: 30;
+}
+.menu-panel button, .menu-panel label {
+  display: flex; align-items: center; gap: 10px; text-align: left;
+  background: none; border: 0; padding: 10px 12px; border-radius: 8px; font-size: 15px; cursor: pointer;
+}
+.menu-panel button:hover, .menu-panel label:hover { background: var(--card-2); }
+.menu-note { font-size: 13px; color: var(--muted); padding: 6px 12px 8px; line-height: 1.45; }
+
+main { flex: 1; width: 100%; max-width: 1080px; margin: 0 auto; padding: 40px 20px 64px; }
+.banner { border: 1px solid var(--danger); color: var(--danger); border-radius: var(--radius); padding: 10px 14px; margin-bottom: 24px; font-size: 15px; }
+
+.hero { margin-bottom: 36px; max-width: 720px; }
+.hero h1 { font-size: clamp(38px, 6vw, 60px); }
+.hero p { color: var(--muted); margin-top: 10px; font-size: 18px; }
+.pips { display: flex; gap: 8px; margin-top: 20px; align-items: center; }
+.pip { width: 26px; height: 8px; border-radius: 4px; border: 1px solid var(--gold); }
+.pip.on { background: var(--gold); }
+.pips-label { color: var(--muted); font-size: 14px; margin-left: 8px; white-space: nowrap; }
+
+.tablets { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 22px; }
+.tablet {
+  position: relative; display: flex; flex-direction: column; align-items: center; text-align: center;
+  min-height: 300px; padding: 30px 18px 20px;
+  background: var(--card); color: var(--text); border: 1px solid var(--line);
+  border-radius: 50% 50% 14px 14px / 84px 84px 14px 14px;
+  text-decoration: none;
+}
+.tablet::before {
+  content: ""; position: absolute; inset: 7px; pointer-events: none;
+  border: 1px solid var(--line);
+  border-radius: 50% 50% 9px 9px / 78px 78px 9px 9px;
+}
+.tablet:hover { border-color: var(--gold); }
+.tablet:hover::before { border-color: var(--gold); }
+.tablet:focus-visible { box-shadow: var(--focus); border-radius: 50% 50% 14px 14px / 84px 84px 14px 14px; }
+.numeral { font-family: var(--serif); color: var(--gold-text); font-size: 40px; font-weight: 600; line-height: 1; margin-top: 18px; }
+.tablet h2 { font-size: 27px; margin-top: 22px; }
+.tablet .sub { color: var(--muted); font-size: 15px; margin-top: 6px; line-height: 1.4; }
+.status { margin-top: auto; padding-top: 18px; font-size: 14px; color: var(--muted); display: inline-flex; align-items: center; gap: 6px; }
+.status.done { color: var(--gold-text); font-weight: 600; }
+.status.started { color: var(--text); }
+.tablet.is-done { border-color: var(--gold); }
+
+body[data-track="kid"] .tablet { background: var(--jewel, #FFD45C); border-color: transparent; color: #1B2A4E; }
+body[data-track="kid"] .tablet::before { border-color: rgba(27, 42, 78, 0.22); }
+body[data-track="kid"] .tablet .sub, body[data-track="kid"] .tablet .status { color: #1B2A4E; }
+body[data-track="kid"] .tablet .numeral { color: #1B2A4E; }
+body[data-track="kid"] .tablet.is-done { border-color: #1B2A4E; }
+body[data-track="kid"] .tablet:hover { border-color: #1B2A4E; }
+
+.badge-shelf { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+.badge {
+  width: 58px; height: 58px; border-radius: 50%;
+  display: inline-flex; align-items: center; justify-content: center;
+  border: 2px dashed var(--field-line); color: var(--field-line); font-size: 26px; background: var(--card);
+}
+.badge.earned { border: 3px solid var(--gold); background: #FFF4CC; color: #8A5F00; }
+
+/* step page */
+.step { max-width: 740px; margin: 0 auto; }
+.back { margin-bottom: 26px; }
+.step-head { display: flex; gap: 20px; align-items: flex-start; }
+.step-mark {
+  flex-shrink: 0; width: 74px; height: 92px; display: flex; align-items: flex-end; justify-content: center; padding-bottom: 14px;
+  border: 1px solid var(--gold); border-radius: 50% 50% 8px 8px / 30px 30px 8px 8px;
+  font-family: var(--serif); font-size: 32px; font-weight: 600; color: var(--gold-text);
+}
+body[data-track="kid"] .step-mark { background: var(--jewel); border-color: transparent; color: #1B2A4E; }
+.step-head h1 { font-size: clamp(34px, 5vw, 48px); }
+.step-head .sub { color: var(--muted); font-size: 18px; margin-top: 6px; }
+.idea { font-family: var(--serif); font-size: 24px; line-height: 1.4; margin: 30px 0 8px; }
+body[data-track="kid"] .idea { font-family: var(--sans); font-size: 20px; }
+.verses { margin: 28px 0 8px; display: flex; flex-direction: column; gap: 22px; }
+.verse { border-left: 2px solid var(--gold); border-radius: 0; padding: 2px 0 2px 20px; }
+.verse blockquote { margin: 0; font-family: var(--serif); font-style: italic; font-weight: 500; font-size: 22px; line-height: 1.5; }
+.verse cite { display: block; font-style: normal; color: var(--gold-text); font-size: 15px; margin-top: 6px; font-weight: 600; }
+.verse .meaning { font-size: 16px; color: var(--muted); margin-top: 6px; }
+.verse .meaning strong { color: var(--text); font-weight: 600; }
+.helper {
+  margin: 28px 0 0; padding: 14px 16px; border-radius: var(--radius);
+  background: #FFF4CC; color: #4A3700; display: flex; gap: 12px; font-size: 16px; line-height: 1.5;
+}
+.helper i { font-size: 22px; flex-shrink: 0; margin-top: 1px; }
+.helper strong { display: block; font-weight: 600; }
+.divider { border: 0; border-top: 1px solid var(--line); margin: 36px 0 8px; }
+
+.q { margin-top: 30px; }
+.q-label { display: block; font-weight: 600; font-size: 17px; line-height: 1.4; }
+.q-hint { display: block; color: var(--muted); font-size: 15px; margin-top: 3px; line-height: 1.45; }
+.deeper { display: inline-block; color: var(--gold-text); font-size: 14px; font-weight: 600; margin-bottom: 4px; }
+textarea, input[type="text"], input[type="date"], select {
+  width: 100%; margin-top: 10px; background: var(--field); border: 1px solid var(--field-line);
+  border-radius: var(--radius); padding: 11px 13px; font-size: 16px; line-height: 1.5;
+}
+textarea { min-height: 96px; resize: vertical; }
+textarea:focus, input:focus, select:focus { outline: none; border-color: var(--gold); box-shadow: var(--focus); }
+::placeholder { color: var(--muted); opacity: 0.8; }
+.area-block { margin-top: 30px; }
+.area-name { font-family: var(--serif); font-size: 26px; color: var(--gold-text); }
+body[data-track="kid"] .area-name { color: var(--text); }
+
+.chips { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
+.chip {
+  border: 1px solid var(--field-line); background: transparent; border-radius: 999px;
+  padding: 8px 14px; font-size: 15px; display: inline-flex; align-items: center; gap: 6px;
+}
+.chip[aria-pressed="true"] { background: var(--gold); border-color: var(--gold); color: var(--on-gold); font-weight: 600; }
+.tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 12px; margin-top: 12px; }
+.tile {
+  border: 2px solid var(--field-line); background: var(--card); border-radius: 16px;
+  padding: 14px 14px; text-align: left; font-size: 17px; line-height: 1.3; min-height: 64px;
+  display: flex; align-items: center; gap: 10px;
+}
+.tile .tick { width: 24px; height: 24px; border-radius: 50%; border: 2px solid var(--field-line); flex-shrink: 0; display: inline-flex; align-items: center; justify-content: center; font-size: 15px; color: transparent; }
+.tile[aria-pressed="true"] { border-color: #2851A3; background: #E3ECFF; }
+.tile[aria-pressed="true"] .tick { background: #2851A3; border-color: #2851A3; color: #FFFFFF; }
+
+.goal { margin-top: 22px; border: 1px solid var(--line); border-radius: 14px; padding: 6px 20px 22px; background: var(--card); }
+.goal-head { display: flex; justify-content: space-between; align-items: center; margin-top: 14px; }
+.goal-head h3 { font-size: 24px; font-variant-numeric: lining-nums; }
+.goal .q { margin-top: 18px; }
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 0 16px; }
+.add-row { margin-top: 18px; }
+.empty-note { margin-top: 14px; color: var(--muted); font-style: italic; }
+.swap {
+  display: grid; grid-template-columns: auto 1fr; gap: 12px; align-items: start;
+  border: 1px solid var(--field-line); border-radius: 12px; padding: 14px 16px; margin-top: 12px;
+  background: transparent; text-align: left; width: 100%;
+}
+.swap[aria-pressed="true"] { border-color: var(--gold); background: var(--card); }
+.swap .box { width: 22px; height: 22px; border: 1px solid var(--field-line); border-radius: 6px; margin-top: 3px; display: inline-flex; align-items: center; justify-content: center; color: transparent; }
+.swap[aria-pressed="true"] .box { background: var(--gold); border-color: var(--gold); color: var(--on-gold); }
+.swap .old { color: var(--muted); text-decoration: line-through; text-decoration-thickness: 1px; display: block; }
+.swap .new { font-family: var(--serif); font-size: 21px; font-weight: 600; display: block; margin-top: 2px; }
+body[data-track="kid"] .swap .new { font-family: var(--sans); font-size: 18px; }
+body[data-track="kid"] .swap[aria-pressed="true"] { border-color: #2851A3; background: #E3ECFF; }
+body[data-track="kid"] .swap[aria-pressed="true"] .box { background: #2851A3; border-color: #2851A3; color: #fff; }
+.pair { display: grid; grid-template-columns: 1fr auto 1fr; gap: 10px; align-items: end; }
+.pair .arrow { padding-bottom: 12px; color: var(--gold-text); font-size: 20px; }
+.habit-row { border-top: 1px solid var(--line); padding: 18px 0 4px; margin-top: 18px; }
+.habit-row .two-col { grid-template-columns: 1fr 1fr; }
+
+.finish {
+  margin-top: 44px; padding: 22px; border: 1px solid var(--line); border-radius: 14px; background: var(--card);
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px;
+}
+.saved { color: var(--muted); font-size: 14px; display: inline-flex; align-items: center; gap: 6px; }
+.step-nav { display: flex; justify-content: space-between; gap: 12px; margin-top: 22px; flex-wrap: wrap; }
+
+/* summary */
+.hero-actions { margin-top: 22px; display: flex; flex-wrap: wrap; gap: 10px; }
+.summary { max-width: 880px; margin: 0 auto; }
+.summary-bar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; margin-bottom: 22px; }
+.sum-note { color: var(--muted); font-size: 15px; margin-top: 10px; }
+.finished-banner { border: 1px solid var(--gold); color: var(--gold-text); border-radius: var(--radius); padding: 12px 16px; margin: 0 0 20px; font-weight: 600; }
+.include { margin-bottom: 24px; }
+.include > summary { cursor: pointer; color: var(--muted); font-size: 15px; display: inline-flex; align-items: center; gap: 6px; }
+.include-list { display: flex; flex-wrap: wrap; gap: 10px 22px; margin-top: 12px; }
+.include-list label { display: flex; gap: 8px; align-items: center; font-size: 15px; cursor: pointer; }
+.include-list input { accent-color: var(--gold); width: 18px; height: 18px; }
+.sheet { position: relative; background: var(--card); border: 1px solid var(--gold); border-radius: 50% 50% 16px 16px / 150px 150px 16px 16px; padding: 76px 56px 48px; }
+.sheet::before { content: ""; position: absolute; inset: 9px; pointer-events: none; border: 1px solid var(--line); border-radius: 50% 50% 10px 10px / 142px 142px 10px 10px; }
+.sheet-head { text-align: center; max-width: 620px; margin: 0 auto; }
+.sheet-head .year { color: var(--gold-text); font-family: var(--serif); font-size: 22px; font-weight: 600; letter-spacing: 0.06em; }
+.sheet-head h1 { font-size: clamp(36px, 5vw, 52px); margin-top: 4px; }
+.statement { font-family: var(--serif); font-style: italic; font-weight: 500; font-size: clamp(24px, 3vw, 30px); line-height: 1.35; margin-top: 18px; white-space: pre-line; }
+.statement.empty { font-style: normal; font-family: var(--sans); font-size: 16px; color: var(--muted); }
+.sheet-verse { color: var(--muted); font-size: 14px; margin-top: 14px; }
+.sum-section { margin-top: 40px; break-inside: avoid; }
+.sum-section h2 { font-size: 28px; padding-bottom: 8px; border-bottom: 1px solid var(--line); }
+.sum-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px 32px; margin-top: 16px; }
+.sum-item .k { display: block; font-family: var(--serif); color: var(--gold-text); font-size: 20px; font-weight: 600; line-height: 1.25; }
+.sum-item .v { display: block; margin-top: 2px; white-space: pre-line; }
+.sum-goal { padding: 16px 0; border-bottom: 1px solid var(--line); break-inside: avoid; }
+.sum-goal:last-child { border-bottom: 0; }
+.sum-goal h3 { font-size: 25px; }
+.sum-goal .meta { color: var(--muted); font-size: 15px; margin-top: 2px; }
+.sum-goal dl { display: grid; grid-template-columns: max-content 1fr; gap: 4px 18px; margin: 10px 0 0; }
+.sum-goal dt { color: var(--muted); font-size: 15px; padding-top: 1px; }
+.sum-goal dd { margin: 0; white-space: pre-line; }
+.sum-rows { margin-top: 10px; }
+.sum-row { display: grid; grid-template-columns: 140px 1fr; gap: 16px; padding: 10px 0; border-bottom: 1px solid var(--line); }
+.sum-row:last-child { border-bottom: 0; }
+.sum-row .k { font-family: var(--serif); color: var(--gold-text); font-size: 20px; font-weight: 600; }
+.sum-row .d { display: block; color: var(--muted); font-size: 15px; }
+.sum-swap .old { display: block; color: var(--muted); text-decoration: line-through; text-decoration-thickness: 1px; }
+.sum-swap .new { display: block; font-family: var(--serif); font-size: 22px; font-weight: 600; line-height: 1.3; }
+.sum-prayer { font-family: var(--serif); font-style: italic; font-size: 22px; line-height: 1.5; margin-top: 14px; white-space: pre-line; }
+.sum-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+.sum-chip { border: 1px solid var(--line); border-radius: 999px; padding: 4px 12px; font-size: 15px; }
+body[data-track="kid"] .sheet { border: 3px solid #2851A3; }
+body[data-track="kid"] .sheet::before { border-color: rgba(40, 81, 163, 0.25); }
+body[data-track="kid"] .sheet-head .year { color: #2851A3; }
+body[data-track="kid"] .statement { font-family: var(--sans); font-style: normal; font-size: 20px; }
+body[data-track="kid"] .sum-item .k, body[data-track="kid"] .sum-row .k { color: #2851A3; font-family: var(--sans); font-size: 17px; }
+body[data-track="kid"] .sum-chip { background: #E3ECFF; border-color: transparent; color: #1B2A4E; }
+body[data-track="kid"] .sum-swap .new { font-family: var(--sans); font-size: 18px; }
+body[data-track="kid"] .sum-prayer { font-family: var(--sans); font-size: 19px; }
+
+/* people */
+.people-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 20px; margin-top: 8px; }
+.person-card {
+  position: relative; background: var(--card); border: 1px solid var(--line); color: var(--text);
+  border-radius: 50% 50% 14px 14px / 60px 60px 14px 14px; padding: 30px 16px 16px; text-align: center;
+  display: flex; flex-direction: column; align-items: center; gap: 4px;
+}
+.person-card .open { background: none; border: 0; display: flex; flex-direction: column; align-items: center; gap: 6px; width: 100%; padding: 0; }
+.person-card .initial { width: 54px; height: 54px; font-size: 24px; font-family: var(--serif); }
+.person-card .name { font-family: var(--serif); font-size: 26px; font-weight: 600; margin-top: 6px; }
+.person-card .meta { color: var(--muted); font-size: 14px; }
+.person-card .edit { margin-top: 10px; font-size: 14px; }
+.person-card:hover { border-color: var(--gold); }
+.add-card {
+  border: 1px dashed var(--field-line); border-radius: 50% 50% 14px 14px / 60px 60px 14px 14px;
+  background: transparent; min-height: 200px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; color: var(--muted);
+}
+.add-card i { font-size: 30px; color: var(--gold-text); }
+.add-card:hover { border-color: var(--gold); color: var(--text); }
+.form-card { max-width: 560px; margin-top: 28px; background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 8px 22px 22px; }
+.track-options { display: flex; flex-direction: column; gap: 10px; margin-top: 12px; }
+.track-option { display: flex; gap: 12px; align-items: flex-start; border: 1px solid var(--field-line); border-radius: var(--radius); padding: 12px 14px; cursor: pointer; }
+.track-option:has(input:checked) { border-color: var(--gold); }
+.track-option input { margin-top: 5px; accent-color: var(--gold); }
+.track-option strong { display: block; font-weight: 600; }
+.track-option span { color: var(--muted); font-size: 15px; }
+.form-actions { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 22px; align-items: center; }
+.err { color: var(--danger); font-size: 14px; margin-top: 6px; display: block; }
+.confirm { margin-top: 18px; padding: 14px; border: 1px solid var(--danger); border-radius: var(--radius); }
+.privacy { margin-top: 36px; color: var(--muted); font-size: 15px; max-width: 640px; display: flex; gap: 10px; }
+.privacy i { color: var(--gold-text); font-size: 20px; margin-top: 2px; }
+
+footer { border-top: 1px solid var(--line); }
+.footer-inner { max-width: 1080px; margin: 0 auto; padding: 20px; color: var(--muted); font-size: 14px; display: flex; flex-wrap: wrap; gap: 6px 24px; justify-content: space-between; }
+
+.toast {
+  position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%);
+  background: var(--gold); color: var(--on-gold); font-weight: 600; padding: 10px 18px; border-radius: 999px; z-index: 50;
+  font-size: 15px;
+}
+.celebrate { position: fixed; inset: 0; background: rgba(20, 29, 51, 0.55); display: flex; align-items: center; justify-content: center; z-index: 60; padding: 20px; }
+.celebrate-card { background: #FFFFFF; color: #1B2A4E; border-radius: 24px; padding: 30px 28px; text-align: center; max-width: 360px; width: 100%; }
+.celebrate-card .big-badge { width: 110px; height: 110px; border-radius: 50%; margin: 0 auto 14px; display: flex; align-items: center; justify-content: center; font-size: 54px; background: #FFF4CC; color: #8A5F00; border: 4px solid #E0A400; animation: pop 0.5s ease-out; }
+.celebrate-card h2 { font-size: 32px; }
+.celebrate-card p { margin: 6px 0 18px; color: #4A5878; }
+@keyframes pop { 0% { transform: scale(0.4); } 70% { transform: scale(1.12); } 100% { transform: scale(1); } }
+@media (prefers-reduced-motion: reduce) { .celebrate-card .big-badge { animation: none; } }
+
+@media print {
+  @page { size: letter; margin: 0.5in; }
+  :root, html { color-scheme: light; background: #FFFFFF; }
+  .sum-section { break-inside: auto; }
+  .sum-section h2 { break-after: avoid; }
+  .sum-item, .sum-goal, .sum-row, .sum-swap, .sum-prayer, .sheet-head { break-inside: avoid; }
+  body, body[data-track="kid"] {
+    --page: #FFFFFF; --card: #FFFFFF; --text: #1B2A4E; --muted: #4A5878; --gold-text: #7A5C00; --line: rgba(27, 42, 78, 0.2);
+    background: #FFFFFF; color: #1B2A4E; font-size: 11pt;
+  }
+  .topbar, footer, .no-print, .toast, .celebrate { display: none !important; }
+  main { padding: 0; max-width: none; }
+  .summary { max-width: none; }
+  .sheet { padding: 44px 34px 20px; border-radius: 50% 50% 12px 12px / 96px 96px 12px 12px; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .sheet::before { border-radius: 50% 50% 8px 8px / 90px 90px 8px 8px; }
+  .sheet-head h1 { font-size: 28pt; }
+  .statement { font-size: 17pt; }
+  .sum-section { margin-top: 20px; }
+  .sum-section h2 { font-size: 17pt; }
+  .sum-goal h3 { font-size: 15pt; }
+  .sum-item .k, .sum-row .k { font-size: 13pt; }
+  .sum-swap .new, .sum-prayer { font-size: 13pt; }
+  .badge.earned, .sum-chip { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}
+@media (max-width: 900px) { .tablets { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) {
+  .topbar-inner { padding: 10px 14px; gap: 8px; }
+  .wordmark { font-size: 19px; white-space: nowrap; gap: 5px; }
+  .wordmark span { font-size: 15px; }
+  .top-actions { gap: 2px; }
+  .top-actions .btn { padding: 7px 8px; }
+  .top-actions .person-chip { padding: 4px; }
+  .top-actions .chip-name, .top-actions .nav-label { display: none; }
+}
+@media (max-width: 560px) {
+  main { padding-top: 28px; }
+  .tablets { grid-template-columns: 1fr 1fr; gap: 14px; }
+  .tablet { min-height: 250px; padding: 22px 10px 14px; border-radius: 50% 50% 12px 12px / 64px 64px 12px 12px; }
+  .tablet::before { border-radius: 50% 50% 8px 8px / 58px 58px 8px 8px; inset: 5px; }
+  .tablet h2 { font-size: 22px; margin-top: 16px; }
+  .numeral { font-size: 32px; margin-top: 12px; }
+  .two-col, .habit-row .two-col { grid-template-columns: 1fr; }
+  .pair { grid-template-columns: 1fr; }
+  .pair .arrow { display: none; }
+  .step-head { flex-direction: column; gap: 14px; }
+  .step-mark { width: 60px; height: 74px; font-size: 26px; }
+  .person-chip .chip-name { display: none; }
+  .wordmark { font-size: 22px; }
+  .sheet { padding: 56px 20px 28px; border-radius: 50% 50% 12px 12px / 84px 84px 12px 12px; }
+  .sheet::before { inset: 6px; border-radius: 50% 50% 8px 8px / 78px 78px 8px 8px; }
+  .sum-grid { grid-template-columns: 1fr; }
+  .sum-row { grid-template-columns: 1fr; gap: 2px; }
+  .sum-goal dl { grid-template-columns: 1fr; gap: 0; }
+  .sum-goal dd { margin-bottom: 8px; }
+  .pips { gap: 5px; }
+  .pip { width: 18px; }
+}
+</style>
+</head>
+<body data-track="adult">
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="wordmark" href="#/people">A New You <span>2027</span></a>
+    <div class="top-actions" id="topActions"></div>
+  </div>
+</header>
+<main id="app" tabindex="-1"></main>
+<footer>
+  <div class="footer-inner">
+    <span>Based on a lesson from our church.</span>
+    <span>Scripture quotations are from the World English Bible, which is in the public domain.</span>
+  </div>
+</footer>
+
+<script>
+(function () {
+  "use strict";
+
+  /* ---------- Scripture (World English Bible, public domain) ---------- */
+  var VERSES = {
+    "Jeremiah 33:3": "Call to me, and I will answer you, and will show you great and difficult things, which you don’t know.",
+    "Proverbs 3:5-6": "Trust in Yahweh with all your heart, and don’t lean on your own understanding. In all your ways acknowledge him, and he will make your paths straight.",
+    "Habakkuk 2:2-3": "Yahweh answered me, “Write the vision, and make it plain on tablets, that he who runs may read it. For the vision is yet for the appointed time, and it hurries toward the end, and won’t prove false. Though it takes time, wait for it; because it will surely come. It won’t delay.”",
+    "Proverbs 16:3": "Commit your deeds to Yahweh, and your plans shall succeed.",
+    "Proverbs 21:5": "The plans of the diligent surely lead to profit; and everyone who is hasty surely rushes to poverty.",
+    "James 2:17": "Even so faith, if it has no works, is dead in itself.",
+    "James 1:22": "But be doers of the word, and not only hearers, deluding your own selves.",
+    "Hebrews 12:1-2": "Therefore let’s also, seeing we are surrounded by so great a cloud of witnesses, lay aside every weight and the sin which so easily entangles us, and let’s run with perseverance the race that is set before us, looking to Jesus, the author and perfecter of faith, who for the joy that was set before him endured the cross, despising its shame, and has sat down at the right hand of the throne of God.",
+    "Romans 12:2": "Don’t be conformed to this world, but be transformed by the renewing of your mind, so that you may prove what is the good, well-pleasing, and perfect will of God.",
+    "Philippians 4:8": "Finally, brothers, whatever things are true, whatever things are honorable, whatever things are just, whatever things are pure, whatever things are lovely, whatever things are of good report: if there is any virtue and if there is any praise, think about these things.",
+    "1 Timothy 4:7-8": "But refuse profane and old wives’ fables. Exercise yourself toward godliness. For bodily exercise has some value, but godliness has value in all things, having the promise of the life which is now, and of that which is to come.",
+    "Daniel 6:10": "When Daniel knew that the writing was signed, he went into his house (now his windows were open in his room toward Jerusalem) and he kneeled on his knees three times a day, and prayed, and gave thanks before his God, as he did before.",
+    "Proverbs 13:20": "One who walks with wise men grows wise, but a companion of fools suffers harm."
+  };
+
+  var TRACKS = {
+    adult: { label: "Adult", desc: "The full lesson, for parents and grown-ups." },
+    young: { label: "Young adult", desc: "Same steps, with examples for school, work, and living on your own." },
+    kid: { label: "Kid", desc: "Simpler words, tap-to-choose answers, and a badge for every step." }
+  };
+
+  var AREAS = [
+    { id: "spiritual", name: "Spiritual", q: "What will my relationship with God look like?",
+      adult: "Prayer life, Bible reading, serving at church", young: "Finding a church home, a daily devotional, serving" },
+    { id: "physical", name: "Physical", q: "What will I do to take care of my health?",
+      adult: "Exercise, rest, checkups, eating well", young: "Sleep, workouts, eating well on a budget" },
+    { id: "mental", name: "Mental", q: "What will I read and learn?",
+      adult: "Books, courses, a new skill", young: "Classes, certifications, books, skills for your career" },
+    { id: "emotional", name: "Emotional", q: "What do I need to heal or let go of?",
+      adult: "Hurt, stress, grief, things to release", young: "Stress, comparison, something from the past" },
+    { id: "relational", name: "Relational", q: "Which relationships need my attention?",
+      adult: "Marriage, children, parents, friendships", young: "Family, friends, dating, roommates" },
+    { id: "financial", name: "Financial", q: "What financial goals will I pursue?",
+      adult: "Budget, savings, debt, giving", young: "A first budget, emergency savings, paying off a card, giving" },
+    { id: "purpose", name: "Purpose", q: "What assignment will I move forward?",
+      adult: "Work, ministry, a calling you’ve put off", young: "Career direction, school, serving, a side project" }
+  ];
+
+  var KID_AREAS = [
+    { id: "spiritual", name: "God and me", options: ["Pray every day", "Read Bible stories", "Learn a verse each month", "Go to kids church every week"] },
+    { id: "physical", name: "My body", options: ["Play outside more", "Go to bed on time", "Eat more fruits and veggies", "Get better at my sport"] },
+    { id: "mental", name: "My brain", options: ["Read more books", "Do better in a school subject", "Learn something new", "Finish homework without reminders"] },
+    { id: "emotional", name: "My feelings", options: ["Calm down when I’m upset", "Talk about my feelings", "Be brave when I’m nervous", "Say sorry and forgive"] },
+    { id: "relational", name: "Family and friends", options: ["Be kinder to my brother or sister", "Help my parents more", "Make a new friend", "Include someone who’s left out"] },
+    { id: "financial", name: "Money", options: ["Save part of my allowance", "Give some to church or someone in need", "Save up for something special", "Think before I spend"] },
+    { id: "purpose", name: "Helping others", options: ["Use my talents to bless people", "Help a neighbor", "Serve at church", "Be a good example"] }
+  ];
+
+  var HABIT_AREAS = [
+    { id: "spiritual", name: "Spiritual", ph: "Pray and read Scripture" },
+    { id: "physical", name: "Physical", ph: "Walk 30 minutes, in bed by 10:30" },
+    { id: "mental", name: "Mental", ph: "Read 20 pages" },
+    { id: "financial", name: "Financial", ph: "Track spending, save from every paycheck" },
+    { id: "relational", name: "Relational", ph: "Phone-free dinner, a weekly check-in" },
+    { id: "emotional", name: "Emotional", ph: "Write down three things I’m grateful for" }
+  ];
+
+  var HELPERS = ["Mom", "Dad", "Brother or sister", "Grandparent", "Teacher", "Coach", "Pastor or church teacher", "A good friend"];
+
+  var JEWELS = ["#FFD45C", "#FF9A8A", "#5FD3C6", "#8EC3F5", "#C3B0FF", "#9BE09B", "#FFAFD0", "#FFBE7A"];
+
+  /* ---------- The eight steps ---------- */
+  var STEPS = [
+    {
+      id: "ask", roman: "I", title: "Ask God", sub: "Seek his direction",
+      kidTitle: "Talk to God", kidSub: "Ask him what he wants for you",
+      verses: ["Jeremiah 33:3", "Proverbs 3:5-6"],
+      idea: "Start with what God wants before deciding what you want. Moving fast isn’t the same as moving in the right direction.",
+      kidIdea: "Before we make plans, we ask God what he wants. He loves to answer when we talk to him.",
+      meaning: {
+        "Jeremiah 33:3": "God says: talk to me, and I’ll answer. He wants to show you good things you don’t know yet.",
+        "Proverbs 3:5-6": "Trust God with your whole heart, even when you don’t understand. He’ll help you know which way to go."
+      },
+      helper: "Pray together first, then let them answer in their own words. If they get stuck, ask “What’s one thing that was hard for you this year?”",
+      badge: { name: "Prayer starter", icon: "pray" },
+      fields: {
+        adult: [
+          { type: "text", id: "change", label: "What do you sense God wants you to change?" },
+          { type: "text", id: "develop", label: "What does he want you to develop?" },
+          { type: "text", id: "relationships", label: "Which relationships do you need to address?" },
+          { type: "text", id: "breakHabits", label: "Which habits do you need to break?" },
+          { type: "text", id: "assignment", label: "What assignment have you been neglecting?" },
+          { type: "text", id: "grow", label: "Where does he want you to grow?" },
+          { type: "text", id: "prayer", deeper: true, label: "Write a short prayer asking for direction in 2027." },
+          { type: "text", id: "wrongWay", deeper: true, label: "Is there an area where you’ve been moving fast in the wrong direction?" }
+        ],
+        young: [
+          { type: "text", id: "change", label: "What do you sense God wants you to change?", hint: "Think about school, work, friendships, and your walk with God." },
+          { type: "text", id: "develop", label: "What does he want you to develop?", hint: "A skill, a gift, a character trait" },
+          { type: "text", id: "relationships", label: "Which relationships do you need to address?" },
+          { type: "text", id: "breakHabits", label: "Which habits do you need to break?" },
+          { type: "text", id: "assignment", label: "What assignment have you been neglecting?" },
+          { type: "text", id: "grow", label: "Where does he want you to grow?" },
+          { type: "text", id: "bigDecision", deeper: true, label: "Which decision this year do you most need God’s direction on?", hint: "School, career, where to live, a relationship" },
+          { type: "text", id: "prayer", deeper: true, label: "Write a short prayer asking for direction in 2027." }
+        ],
+        kid: [
+          { type: "pick", id: "helpWith", multi: true, other: true, label: "What would you like God to help you with this year?",
+            options: ["Be kinder", "Listen better", "Be brave", "Tell the truth", "Try new things", "Be patient", "Help at home", "Be a good friend"] },
+          { type: "pick", id: "howTalk", multi: true, label: "How will you talk to God about it?",
+            options: ["Pray at bedtime", "Pray with my family", "Write or draw a prayer", "Pray in the car", "Sing a worship song"] },
+          { type: "text", id: "prayer", deeper: true, label: "Write a short prayer.", hint: "A grown-up can type it for you." }
+        ]
+      }
+    },
+    {
+      id: "vision", roman: "II", title: "Write the vision", sub: "Get clear about where you’re going",
+      kidTitle: "Picture your best year", kidSub: "Dream about 2027",
+      verses: ["Habakkuk 2:2-3"],
+      idea: "If you can’t say clearly where you’re going, it’s hard to plan how to get there. Write it plainly enough to read at a glance.",
+      kidIdea: "God told Habakkuk to write his vision down. Let’s picture what a great 2027 looks like for you.",
+      meaning: {
+        "Habakkuk 2:2-3": "God told Habakkuk to write his vision down clearly so people could read it and run with it. Good things can take time, so keep trusting."
+      },
+      helper: "Read each area out loud and let them tap what fits. There are no wrong answers, and one or two picks per area is plenty.",
+      badge: { name: "Vision writer", icon: "eye" },
+      fields: {
+        adult: [
+          { type: "areas", id: "areas", label: "Write what you want each part of your life to look like in 2027." },
+          { type: "text", id: "statement", deeper: true, label: "Sum up your 2027 vision in one sentence." },
+          { type: "text", id: "december", deeper: true, label: "If 2027 goes the way you hope, what will be different by next December?" }
+        ],
+        young: [
+          { type: "areas", id: "areas", label: "Write what you want each part of your life to look like in 2027." },
+          { type: "text", id: "statement", deeper: true, label: "Sum up your 2027 vision in one sentence." },
+          { type: "text", id: "proud", deeper: true, label: "What would make you proud of yourself a year from now?" }
+        ],
+        kid: [
+          { type: "kidAreas", id: "areas", label: "Tap what you want for 2027." },
+          { type: "text", id: "dream", deeper: true, label: "What’s one big dream you have for 2027?" }
+        ]
+      }
+    },
+    {
+      id: "plan", roman: "III", title: "Create a plan", sub: "Turn your vision into a strategy",
+      kidTitle: "Make a plan", kidSub: "Pick your goals",
+      verses: ["Proverbs 16:3", "Proverbs 21:5"],
+      idea: "A vision tells you where you’re going. A plan tells you how you’ll get there. A goal without a plan is only a wish.",
+      kidIdea: "A plan is how a dream starts to happen. Pick one to three goals and decide how you’ll do them.",
+      meaning: {
+        "Proverbs 16:3": "Give your plans to God and trust him with them.",
+        "Proverbs 21:5": "People who plan carefully and work hard do well. Rushing usually doesn’t end well."
+      },
+      helper: "Help them pick one to three goals from what they chose in Picture your best year. Smaller is better: “read 20 minutes before bed” beats “read more.”",
+      badge: { name: "Plan maker", icon: "map" },
+      fields: {
+        adult: [
+          { type: "goals", id: "goals", label: "Build a plan for each goal.", hint: "Example: improve finances. Steps: make a budget, then save from every paycheck." },
+          { type: "text", id: "firstGoal", deeper: true, label: "Which goal matters most to start in January, and why?" }
+        ],
+        young: [
+          { type: "goals", id: "goals", label: "Build a plan for each goal.", hint: "Example: build an emergency fund. Steps: list monthly costs, then move a set amount every payday." },
+          { type: "text", id: "firstGoal", deeper: true, label: "Which goal matters most to start in January, and why?" }
+        ],
+        kid: [
+          { type: "kidGoals", id: "goals", label: "Pick up to three goals." }
+        ]
+      }
+    },
+    {
+      id: "act", roman: "IV", title: "Act on your plan", sub: "Put your faith to work",
+      kidTitle: "Do it", kidSub: "Take your first step",
+      verses: ["James 2:17", "James 1:22"],
+      idea: "Faith shows up in what you do. You can’t keep doing what you’ve always done and expect a different result.",
+      kidIdea: "Believing in God means doing what he says, not only hearing it. Every goal starts with one small step.",
+      meaning: {
+        "James 2:17": "Believing in God shows up in the things we do.",
+        "James 1:22": "Don’t just hear God’s word. Do what it says."
+      },
+      helper: "Do the first step together if you can. An early win matters more than a big plan.",
+      badge: { name: "Faith in action", icon: "run" },
+      fields: {
+        adult: [
+          { type: "actions", id: "actions", label: "What’s the first action for each goal?" },
+          { type: "text", id: "prayingNotActing", label: "What have you been praying about but not acting on?" },
+          { type: "text", id: "hardDays", deeper: true, label: "What’s your plan for the days you don’t feel like it?" }
+        ],
+        young: [
+          { type: "actions", id: "actions", label: "What’s the first action for each goal?" },
+          { type: "text", id: "prayingNotActing", label: "What have you been praying about but not acting on?" },
+          { type: "text", id: "hardDays", deeper: true, label: "What’s your plan for the days you don’t feel like it?" }
+        ],
+        kid: [
+          { type: "kidActions", id: "actions", label: "What’s the very first thing you’ll do?" },
+          { type: "pick", id: "keepGoing", multi: true, label: "What will help you keep going?",
+            options: ["A reminder from a grown-up", "A sticker or check mark", "Doing it with someone", "Praying about it", "A small reward at the end"] }
+        ]
+      }
+    },
+    {
+      id: "obstacles", roman: "V", title: "Remove the obstacles", sub: "Name what’s holding you back",
+      kidTitle: "Put it down", kidSub: "Drop what slows you down",
+      verses: ["Hebrews 12:1-2"],
+      idea: "Sometimes the next level means putting something down. What you carry from last season can slow down the next one.",
+      kidIdea: "A runner doesn’t carry a heavy backpack in a race. What slows you down that you can put down?",
+      meaning: {
+        "Hebrews 12:1-2": "Like a runner drops heavy things to run faster, we can put down what slows us down and keep our eyes on Jesus."
+      },
+      helper: "Keep this gentle. Share one of your own obstacles first so it feels safe.",
+      badge: { name: "Light traveler", icon: "feather" },
+      fields: {
+        adult: [
+          { type: "chips", id: "holding", other: true, label: "What’s holding you back?",
+            options: ["Bad habits", "Unhealthy relationships", "Negative thinking", "Unforgiveness", "Procrastination", "Financial irresponsibility", "Fear of failure", "Distractions"] },
+          { type: "text", id: "carrying", label: "What are you carrying into 2027 that could keep you from becoming who God wants you to be?" },
+          { type: "text", id: "putDown", label: "What will you put down, and what will you do instead?" },
+          { type: "text", id: "forgive", deeper: true, label: "Who do you need to forgive, or ask forgiveness from, so you can move forward?" }
+        ],
+        young: [
+          { type: "chips", id: "holding", other: true, label: "What’s holding you back?",
+            options: ["Bad habits", "Unhealthy relationships", "Negative thinking", "Unforgiveness", "Procrastination", "Overspending", "Fear of failure", "Distractions", "Comparing myself to others", "Too much time on my phone", "People-pleasing"] },
+          { type: "text", id: "carrying", label: "What are you carrying into 2027 that could keep you from becoming who God wants you to be?" },
+          { type: "text", id: "putDown", label: "What will you put down, and what will you do instead?" },
+          { type: "text", id: "friendSays", deeper: true, label: "Which of these would your closest friend say is your biggest one?" }
+        ],
+        kid: [
+          { type: "pick", id: "inTheWay", multi: true, other: true, label: "What gets in the way of your goals?",
+            options: ["Too much screen time", "Giving up when it’s hard", "Saying mean things when I’m mad", "Forgetting", "Being scared to try", "Putting things off", "Not listening", "Arguing with my brother or sister"] },
+          { type: "pick", id: "instead", multi: true, label: "What will you do instead?",
+            options: ["Set a timer", "Ask for help", "Take a deep breath and pray", "Try one more time", "Do it first, then play"] }
+        ]
+      }
+    },
+    {
+      id: "mind", roman: "VI", title: "Change your thinking", sub: "Renew your mind",
+      kidTitle: "Brain swap", kidSub: "Trade old thoughts for new ones",
+      verses: ["Romans 12:2", "Philippians 4:8"],
+      idea: "Your thoughts shape your decisions, and your decisions shape your direction. A new life needs new thinking.",
+      kidIdea: "What we tell ourselves matters. Swap the old thoughts for true ones.",
+      meaning: {
+        "Romans 12:2": "Don’t just copy what everyone else does. Let God change the way you think.",
+        "Philippians 4:8": "Fill your mind with things that are true, good, and lovely."
+      },
+      helper: "Say the new thoughts out loud together. Kids remember what they hear you say about yourself, too.",
+      badge: { name: "Mind renewer", icon: "bulb" },
+      fields: {
+        adult: [
+          { type: "swaps", id: "swaps", label: "Which of these old thoughts do you catch yourself thinking?", hint: "Tap the ones you want to replace." },
+          { type: "pairs", id: "myPairs", label: "Write your own swaps.", hint: "An old thought, and the truth you’ll replace it with" },
+          { type: "text", id: "fillMind", deeper: true, label: "What will you fill your mind with this year?", hint: "Music, podcasts, books, people" }
+        ],
+        young: [
+          { type: "swaps", id: "swaps", label: "Which of these old thoughts do you catch yourself thinking?", hint: "Tap the ones you want to replace." },
+          { type: "pairs", id: "myPairs", label: "Write your own swaps.", hint: "An old thought, and the truth you’ll replace it with" },
+          { type: "text", id: "feeds", deeper: true, label: "What do you scroll, watch, or listen to that shapes your thinking? What would you change?" }
+        ],
+        kid: [
+          { type: "swaps", id: "swaps", label: "Tap the brain swaps you want to practice." },
+          { type: "pairs", id: "myPairs", max: 1, label: "Make your own brain swap.", hint: "A grown-up can help you write it." }
+        ]
+      }
+    },
+    {
+      id: "habits", roman: "VII", title: "Establish new habits", sub: "Build the discipline to keep going",
+      kidTitle: "Daily habits", kidSub: "Little things, every day",
+      verses: ["1 Timothy 4:7-8", "Daniel 6:10"],
+      idea: "Daniel’s prayer habit was in place before his crisis came. What you do over and over shapes who you become.",
+      kidIdea: "Daniel prayed three times every day. Small things we do every day help us grow big.",
+      meaning: {
+        "1 Timothy 4:7-8": "Exercise is good for your body, but practicing following God is good for everything.",
+        "Daniel 6:10": "Daniel kept praying every day, even when it was hard, because it was already his habit."
+      },
+      helper: "Pick two or three habits at most. Tie each one to something that already happens, like “after I brush my teeth.”",
+      badge: { name: "Habit builder", icon: "repeat" },
+      fields: {
+        adult: [
+          { type: "habits", id: "habits", label: "Choose a habit for each area.", hint: "Leave an area blank if it isn’t a focus this year." },
+          { type: "text", id: "keystone", deeper: true, label: "Which one habit, kept all year, would make the biggest difference?" }
+        ],
+        young: [
+          { type: "habits", id: "habits", label: "Choose a habit for each area.", hint: "Leave an area blank if it isn’t a focus this year." },
+          { type: "text", id: "keystone", deeper: true, label: "Which one habit, kept all year, would make the biggest difference?" }
+        ],
+        kid: [
+          { type: "pick", id: "kidHabits", multi: true, label: "Which habits will you practice?",
+            options: ["Pray before bed", "Read a Bible story", "Read for 20 minutes", "Play outside", "Help with a chore", "Save part of my allowance", "Say thank you", "Practice my sport or instrument", "Make my bed", "Drink water"] },
+          { type: "pick", id: "bestTime", multi: false, label: "When is the best time for your habits?",
+            options: ["In the morning", "After school", "Before bed"] }
+        ]
+      }
+    },
+    {
+      id: "people", roman: "VIII", title: "Get the right people around you", sub: "Build your support system",
+      kidTitle: "My team", kidSub: "The people who cheer you on",
+      verses: ["Proverbs 13:20"],
+      idea: "The people closest to you either encourage your growth or keep you where you are. Growth needs relationships that support it.",
+      kidIdea: "Everybody needs a team. Who helps you grow and cheers you on?",
+      meaning: {
+        "Proverbs 13:20": "Spend time with wise people and you’ll grow wise too."
+      },
+      helper: "Make sure they name at least one trusted adult outside your home, like a teacher, coach, or church leader.",
+      badge: { name: "Team builder", icon: "users" },
+      fields: {
+        adult: [
+          { type: "people", id: "roles", label: "Who in your life does each of these?",
+            roles: ["Challenges you", "Encourages you", "Holds you accountable", "Speaks truth to you", "Celebrates your progress", "Corrects you when you’re wrong"] },
+          { type: "text", id: "closest", label: "Are the people closest to you helping you become better, or helping you stay the same?" },
+          { type: "text", id: "partner", label: "Who will be your accountability partner for 2027, and how often will you check in?" },
+          { type: "text", id: "mentors", label: "Which mentors or spiritual leaders do you want to learn from this year?" },
+          { type: "text", id: "beThat", deeper: true, label: "Who could you be that person for this year?" }
+        ],
+        young: [
+          { type: "people", id: "roles", label: "Who in your life does each of these?",
+            roles: ["Challenges you", "Encourages you", "Holds you accountable", "Speaks truth to you", "Celebrates your progress", "Corrects you when you’re wrong"] },
+          { type: "text", id: "closest", label: "Are the people closest to you helping you become better, or helping you stay the same?" },
+          { type: "text", id: "partner", label: "Who will be your accountability partner for 2027, and how often will you check in?" },
+          { type: "text", id: "meetPeople", deeper: true, label: "Where could you meet people who’d help you grow?", hint: "A young adult ministry, a mentor at work or school" },
+          { type: "text", id: "beThat", deeper: true, label: "Who could you be that person for this year?" }
+        ],
+        kid: [
+          { type: "pick", id: "team", multi: true, label: "Who’s on your team?",
+            options: ["Mom", "Dad", "Brother or sister", "Grandparent", "Aunt or uncle", "Teacher", "Coach", "Pastor or church teacher", "A good friend"] },
+          { type: "text", id: "teamNames", label: "Write the names of your team.", hint: "Or ask a grown-up to." },
+          { type: "pick", id: "teammate", multi: true, label: "How can you be a good teammate?",
+            options: ["Cheer others on", "Tell the truth", "Help when someone is stuck", "Pray for my family and friends"] }
+        ]
+      }
+    }
+  ];
+
+  var SWAPS = {
+    grown: [
+      { old: "I can’t.", nw: "I can do all things through Christ, who strengthens me." },
+      { old: "I’m stuck.", nw: "God is ordering my steps." },
+      { old: "I’ll never change.", nw: "I am being transformed." },
+      { old: "I don’t have enough.", nw: "God can teach me to manage what I have well." },
+      { old: "It’s too late for me.", nw: "God still has a purpose for my life." }
+    ],
+    kid: [
+      { old: "I can’t do it.", nw: "I can do all things through Christ." },
+      { old: "I’m not good at anything.", nw: "God made me with special gifts." },
+      { old: "I always mess up.", nw: "I can learn and try again." },
+      { old: "Nobody likes me.", nw: "God loves me, and my family loves me." },
+      { old: "It’s too hard.", nw: "Hard things help me grow." }
+    ]
+  };
+
+  /* ---------- Storage (this browser only) ---------- */
+  var KEY = "newYou2027.journey.v1";
+  var R_KEY = "newYou2027.roadmap.v1";
+  var D_KEY = "newYou2027.dashboard.v1";
+  var storageOK = true;
+  var data = { version: 1, people: [], currentId: null };
+
+  function load() {
+    try {
+      var raw = window.localStorage.getItem(KEY);
+      if (raw) {
+        var parsed = JSON.parse(raw);
+        if (parsed && Array.isArray(parsed.people)) {
+          data.people = parsed.people.filter(validPerson);
+          data.currentId = parsed.currentId || null;
+        }
+      }
+    } catch (e) { storageOK = false; }
+  }
+  var saveTimer = null;
+  function saveNow() {
+    try { window.localStorage.setItem(KEY, JSON.stringify(data)); storageOK = true; }
+    catch (e) { storageOK = false; }
+    var s = document.getElementById("savedText");
+    if (s) {
+      s.textContent = storageOK ? "Saved on this device" : "Couldn’t save. Use Back up, then Export, before you close this page.";
+    }
+  }
+  function save() {
+    clearTimeout(saveTimer);
+    var s = document.getElementById("savedText");
+    if (s) s.textContent = "Saving…";
+    saveTimer = setTimeout(saveNow, 350);
+  }
+  function validPerson(p) {
+    return p && typeof p.id === "string" && typeof p.name === "string" && TRACKS.hasOwnProperty(p.track);
+  }
+  function uid() { return Math.random().toString(36).slice(2, 10) + Date.now().toString(36).slice(-4); }
+
+  function current() {
+    for (var i = 0; i < data.people.length; i++) if (data.people[i].id === data.currentId) return data.people[i];
+    return null;
+  }
+  function stepAnswers(person, stepId) {
+    if (!person.answers) person.answers = {};
+    if (!person.answers[stepId] || typeof person.answers[stepId] !== "object") person.answers[stepId] = {};
+    return person.answers[stepId];
+  }
+  function hasContent(v) {
+    if (v == null) return false;
+    if (typeof v === "string") return v.trim().length > 0;
+    if (typeof v === "boolean") return v;
+    if (Array.isArray(v)) return v.some(hasContent);
+    if (typeof v === "object") { for (var k in v) if (k !== "id" && hasContent(v[k])) return true; return false; }
+    return false;
+  }
+  function stepStatus(person, stepId) {
+    if (person.done && person.done[stepId]) return "done";
+    var a = person.answers && person.answers[stepId];
+    return a && hasContent(a) ? "started" : "new";
+  }
+  function doneCount(person) {
+    var n = 0;
+    STEPS.forEach(function (s) { if (person.done && person.done[s.id]) n++; });
+    return n;
+  }
+
+  /* ---------- Tiny DOM helper (user text always goes in as text, never HTML) ---------- */
+  function el(tag, props) {
+    var node = document.createElement(tag);
+    props = props || {};
+    Object.keys(props).forEach(function (k) {
+      var v = props[k];
+      if (v == null || v === false) return;
+      if (k === "class") node.className = v;
+      else if (k === "text") node.textContent = v;
+      else if (k === "style") node.setAttribute("style", v);
+      else if (k.slice(0, 2) === "on") node.addEventListener(k.slice(2), v);
+      else if (k === "value") node.value = v;
+      else if (v === true) node.setAttribute(k, "");
+      else node.setAttribute(k, v);
+    });
+    for (var i = 2; i < arguments.length; i++) append(node, arguments[i]);
+    return node;
+  }
+  function append(node, child) {
+    if (child == null || child === false) return;
+    if (Array.isArray(child)) { child.forEach(function (c) { append(node, c); }); return; }
+    node.appendChild(typeof child === "string" ? document.createTextNode(child) : child);
+  }
+  function icon(name) { return el("i", { class: "ti ti-" + name, "aria-hidden": "true" }); }
+
+  var app = document.getElementById("app");
+  var topActions = document.getElementById("topActions");
+
+  function toast(msg) {
+    var old = document.querySelector(".toast");
+    if (old) old.remove();
+    var t = el("div", { class: "toast", role: "status" }, msg);
+    document.body.appendChild(t);
+    setTimeout(function () { t.remove(); }, 2400);
+  }
+
+  /* ---------- Export / import ---------- */
+  function exportData() {
+    var stamp = new Date().toISOString().slice(0, 10);
+    var roadmap = null, dashboard = null;
+    try { roadmap = JSON.parse(window.localStorage.getItem(R_KEY) || "null"); } catch (e) {}
+    try { dashboard = JSON.parse(window.localStorage.getItem(D_KEY) || "null"); } catch (e) {}
+    var blob = new Blob([JSON.stringify({ app: "new-you-2027", exported: new Date().toISOString(), version: 3, people: data.people, roadmap: roadmap || { version: 1, byPerson: {} }, dashboard: dashboard || { version: 1, byPerson: {} } }, null, 2)], { type: "application/json" });
+    var a = el("a", { href: URL.createObjectURL(blob), download: "new-you-2027-backup-" + stamp + ".json" });
+    document.body.appendChild(a);
+    a.click();
+    setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 500);
+    toast("Backup downloaded");
+  }
+  function importData(file) {
+    var reader = new FileReader();
+    reader.onload = function () {
+      var parsed;
+      try { parsed = JSON.parse(reader.result); } catch (e) { toast("That file isn’t a backup from this site."); return; }
+      var incoming = parsed && Array.isArray(parsed.people) ? parsed.people.filter(validPerson) : [];
+      if (!incoming.length) { toast("No people found in that file."); return; }
+      incoming.forEach(function (p) {
+        p.name = String(p.name).slice(0, 40);
+        var idx = data.people.findIndex(function (q) { return q.id === p.id; });
+        if (idx >= 0) data.people[idx] = p; else data.people.push(p);
+      });
+      [[R_KEY, parsed.roadmap], [D_KEY, parsed.dashboard]].forEach(function (pair) {
+        var inc = pair[1];
+        if (!inc || !inc.byPerson || typeof inc.byPerson !== "object") return;
+        try {
+          var r = JSON.parse(window.localStorage.getItem(pair[0]) || "null") || { version: 1, byPerson: {} };
+          if (!r.byPerson || typeof r.byPerson !== "object") r.byPerson = {};
+          Object.keys(inc.byPerson).forEach(function (id) { r.byPerson[id] = inc.byPerson[id]; });
+          window.localStorage.setItem(pair[0], JSON.stringify(r));
+        } catch (e) {}
+      });
+      saveNow();
+      toast("Imported " + incoming.length + (incoming.length === 1 ? " person" : " people"));
+      route();
+    };
+    reader.readAsText(file);
+  }
+
+  function renderTop(person) {
+    topActions.textContent = "";
+    if (person) {
+      append(topActions, el("a", { class: "btn btn-quiet", href: "roadmap.html", "aria-label": "Roadmap" }, icon("route"), el("span", { class: "chip-name" }, "Roadmap")));
+      append(topActions, el("a", { class: "btn btn-quiet", href: "dashboard.html", "aria-label": "Dashboard" }, icon("gauge"), el("span", { class: "chip-name" }, "Dashboard")));
+      append(topActions, el("a", { class: "btn person-chip", href: "#/people", "aria-label": "Switch person (now " + person.name + ")" },
+        el("span", { class: "initial" }, person.name.charAt(0).toUpperCase()),
+        el("span", { class: "chip-name" }, person.name)));
+    }
+    var fileInput = el("input", { type: "file", accept: "application/json,.json", class: "sr-only", id: "importFile",
+      onchange: function (e) { if (e.target.files[0]) importData(e.target.files[0]); e.target.value = ""; } });
+    var menu = el("details", { class: "menu" },
+      el("summary", { class: "btn", "aria-label": "Back up answers" }, icon("device-floppy"), el("span", { class: "chip-name" }, "Back up")),
+      el("div", { class: "menu-panel" },
+        el("button", { type: "button", onclick: function () { menu.open = false; exportData(); } }, icon("download"), "Export a backup file"),
+        el("label", { for: "importFile" }, icon("upload"), "Import a backup file"),
+        fileInput,
+        el("p", { class: "menu-note" }, "Answers are saved only in this browser. Export a backup now and then, and import it to move to another device.")));
+    append(topActions, menu);
+  }
+  document.addEventListener("click", function (e) {
+    Array.prototype.forEach.call(document.querySelectorAll("details.menu[open]"), function (m) {
+      if (!m.contains(e.target)) m.open = false;
+    });
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key !== "Escape") return;
+    Array.prototype.forEach.call(document.querySelectorAll("details.menu[open]"), function (m) { m.open = false; });
+  });
+
+  function storageBanner() {
+    return storageOK ? null : el("div", { class: "banner", role: "alert" },
+      "This browser isn’t letting the page save. Your answers will be lost when you close it unless you use Back up, then Export.");
+  }
+
+  /* ---------- People view ---------- */
+  function renderPeople(opts) {
+    opts = opts || {};
+    document.body.dataset.track = "adult";
+    renderTop(null);
+    app.textContent = "";
+    append(app, storageBanner());
+    append(app, el("section", { class: "hero" },
+      el("h1", {}, "Who’s working on their journey?"),
+      el("p", {}, "Each person gets their own space. Pick yourself, or add someone new.")));
+
+    var grid = el("div", { class: "people-grid" });
+    data.people.forEach(function (p) {
+      append(grid, el("div", { class: "person-card" },
+        el("button", { type: "button", class: "open", onclick: function () { data.currentId = p.id; saveNow(); location.hash = "#/steps"; } },
+          el("span", { class: "initial" }, p.name.charAt(0).toUpperCase()),
+          el("span", { class: "name" }, p.name),
+          el("span", { class: "meta" }, TRACKS[p.track].label + ", " + doneCount(p) + " of 8 steps")),
+        el("button", { type: "button", class: "btn btn-quiet edit", onclick: function () { renderPeople({ edit: p.id }); } }, icon("pencil"), "Edit")));
+    });
+    if (!opts.adding && !opts.edit) {
+      append(grid, el("button", { type: "button", class: "add-card", onclick: function () { renderPeople({ adding: true }); } },
+        icon("user-plus"), el("span", {}, "Add a person")));
+    }
+    append(app, grid);
+    if (opts.adding || opts.edit) append(app, personForm(opts.edit ? data.people.find(function (p) { return p.id === opts.edit; }) : null));
+
+    append(app, el("p", { class: "privacy" }, icon("lock"),
+      el("span", {}, "Answers stay in this browser on this device and aren’t sent anywhere. Use Back up to save a copy or move to another device.")));
+    var focusTarget = app.querySelector("#personName");
+    if (focusTarget) focusTarget.focus();
+  }
+
+  function personForm(person) {
+    var name = el("input", { type: "text", id: "personName", maxlength: "40", autocomplete: "off", placeholder: "First name or nickname", value: person ? person.name : "" });
+    var err = el("span", { class: "err", role: "alert" });
+    name.addEventListener("input", function () { err.textContent = ""; });
+    var chosen = person ? person.track : "adult";
+    var options = el("div", { class: "track-options", role: "radiogroup", "aria-label": "Which version?" });
+    Object.keys(TRACKS).forEach(function (k) {
+      var radio = el("input", { type: "radio", name: "track", value: k });
+      if (k === chosen) radio.checked = true;
+      append(options, el("label", { class: "track-option" }, radio,
+        el("span", {}, el("strong", {}, TRACKS[k].label), TRACKS[k].desc)));
+    });
+    var confirmBox = el("div");
+    var form = el("form", { class: "form-card", onsubmit: function (e) {
+      e.preventDefault();
+      var n = name.value.trim();
+      if (!n) { err.textContent = "Enter a name first."; name.focus(); return; }
+      var t = form.querySelector("input[name=track]:checked").value;
+      if (person) { person.name = n; person.track = t; }
+      else {
+        var p = { id: uid(), name: n, track: t, created: new Date().toISOString(), answers: {}, done: {} };
+        data.people.push(p);
+        data.currentId = p.id;
+      }
+      saveNow();
+      if (person) renderPeople(); else location.hash = "#/steps";
+    } },
+      el("div", { class: "q" }, el("label", { class: "q-label", for: "personName" }, person ? "Name" : "What’s their name?"), name, err),
+      el("div", { class: "q" }, el("span", { class: "q-label" }, "Which version fits them?"), options),
+      el("div", { class: "form-actions" },
+        el("button", { type: "submit", class: "btn btn-gold" }, person ? "Save changes" : "Add person"),
+        el("button", { type: "button", class: "btn btn-quiet", onclick: function () { renderPeople(); } }, "Cancel"),
+        person ? el("button", { type: "button", class: "btn btn-danger", style: "margin-left:auto", onclick: function () {
+          confirmBox.textContent = "";
+          append(confirmBox, el("div", { class: "confirm" },
+            el("p", {}, "Remove " + person.name + " and all their answers from this device? This can’t be undone unless you have a backup."),
+            el("div", { class: "form-actions" },
+              el("button", { type: "button", class: "btn btn-danger", onclick: function () {
+                data.people = data.people.filter(function (p) { return p.id !== person.id; });
+                try {
+                  var r = JSON.parse(window.localStorage.getItem(R_KEY) || "null");
+                  if (r && r.byPerson && r.byPerson[person.id]) { delete r.byPerson[person.id]; window.localStorage.setItem(R_KEY, JSON.stringify(r)); }
+                  var dsh = JSON.parse(window.localStorage.getItem(D_KEY) || "null");
+                  if (dsh && dsh.byPerson && dsh.byPerson[person.id]) { delete dsh.byPerson[person.id]; window.localStorage.setItem(D_KEY, JSON.stringify(dsh)); }
+                } catch (e) {}
+                if (data.currentId === person.id) data.currentId = null;
+                saveNow(); renderPeople(); toast("Removed " + person.name);
+              } }, icon("trash"), "Remove"),
+              el("button", { type: "button", class: "btn btn-quiet", onclick: function () { confirmBox.textContent = ""; } }, "Keep"))));
+        } }, icon("trash"), "Remove") : null),
+      confirmBox);
+    return form;
+  }
+
+  /* ---------- Steps overview ---------- */
+  function renderSteps(person) {
+    var kid = person.track === "kid";
+    document.body.dataset.track = person.track;
+    renderTop(person);
+    app.textContent = "";
+    append(app, storageBanner());
+    var done = doneCount(person);
+    var hero = el("section", { class: "hero" },
+      el("h1", {}, kid ? person.name + "’s 2027 adventure" : person.name + "’s 2027 journey"),
+      el("p", {}, kid ? "Pick any step to start. Finish a step to earn its badge." : "Work through the steps in any order. Your answers save as you type."));
+    if (kid) {
+      var shelf = el("div", { class: "badge-shelf", "aria-label": done + " of 8 badges earned" });
+      STEPS.forEach(function (s) {
+        var earned = person.done && person.done[s.id];
+        append(shelf, el("span", { class: "badge" + (earned ? " earned" : ""), title: earned ? s.badge.name : "Not earned yet" }, icon(earned ? s.badge.icon : "star")));
+      });
+      append(hero, shelf);
+    } else {
+      var pips = el("div", { class: "pips", role: "img", "aria-label": done + " of 8 steps complete" });
+      STEPS.forEach(function (s) { append(pips, el("span", { class: "pip" + (person.done && person.done[s.id] ? " on" : "") })); });
+      append(pips, el("span", { class: "pips-label", "aria-hidden": "true" }, done + " of 8 complete"));
+      append(hero, pips);
+    }
+    append(hero, el("div", { class: "hero-actions" },
+      el("a", { class: done === 8 ? "btn btn-gold" : "btn", href: "#/summary" },
+        icon(kid ? "award" : "file-text"), kid ? "See my certificate" : "View my vision"),
+      el("a", { class: "btn", href: "roadmap.html" }, icon("route"), kid ? "See my year map" : "Open my roadmap"),
+      el("a", { class: "btn", href: "dashboard.html" }, icon("gauge"), kid ? "My star chart" : "Open my dashboard")));
+    append(app, hero);
+
+    var grid = el("div", { class: "tablets" });
+    STEPS.forEach(function (s, i) {
+      var st = stepStatus(person, s.id);
+      var label = st === "done" ? "Complete" : st === "started" ? "In progress" : "Not started";
+      append(grid, el("a", { class: "tablet" + (st === "done" ? " is-done" : ""), href: "#/step/" + s.id,
+        style: kid ? "--jewel:" + JEWELS[i] : null, "aria-label": "Step " + (i + 1) + ": " + (kid ? s.kidTitle : s.title) + ". " + label },
+        el("span", { class: "numeral", "aria-hidden": "true" }, s.roman),
+        el("h2", {}, kid ? s.kidTitle : s.title),
+        el("p", { class: "sub" }, kid ? s.kidSub : s.sub),
+        el("span", { class: "status " + st }, st === "done" ? icon(kid ? s.badge.icon : "check") : null, label)));
+    });
+    append(app, grid);
+  }
+
+  /* ---------- Field renderers ---------- */
+  function qWrap(f, inputId, extra) {
+    return el("div", { class: "q" },
+      f.deeper ? el("span", { class: "deeper" }, "Going deeper") : null,
+      el(inputId ? "label" : "span", { class: "q-label", for: inputId || null }, f.label),
+      f.hint ? el("span", { class: "q-hint" }, f.hint) : null,
+      extra);
+  }
+  function textArea(id, value, onInput, placeholder, rows) {
+    return el("textarea", { id: id, rows: rows || 3, placeholder: placeholder || null, value: value || "",
+      oninput: function (e) { onInput(e.target.value); } });
+  }
+
+  function choiceGroup(opts, selected, multi, onChange, kid) {
+    var wrap = el("div", { class: kid ? "tiles" : "chips", role: "group" });
+    selected = Array.isArray(selected) ? selected.slice() : (selected ? [selected] : []);
+    opts.forEach(function (o) {
+      var on = selected.indexOf(o) >= 0;
+      var b = el("button", { type: "button", class: kid ? "tile" : "chip", "aria-pressed": on ? "true" : "false" },
+        kid ? el("span", { class: "tick" }, icon("check")) : null, el("span", {}, o));
+      b.addEventListener("click", function () {
+        var idx = selected.indexOf(o);
+        if (multi) { if (idx >= 0) selected.splice(idx, 1); else selected.push(o); }
+        else { selected = idx >= 0 ? [] : [o]; }
+        Array.prototype.forEach.call(wrap.children, function (c) {
+          c.setAttribute("aria-pressed", selected.indexOf(c.textContent) >= 0 ? "true" : "false");
+        });
+        onChange(multi ? selected.slice() : (selected[0] || ""));
+      });
+      append(wrap, b);
+    });
+    return wrap;
+  }
+
+  var R = {};
+
+  R.text = function (f, a, ctx) {
+    var id = ctx.step.id + "-" + f.id;
+    return qWrap(f, id, textArea(id, a[f.id], function (v) { a[f.id] = v; save(); }, f.placeholder));
+  };
+
+  R.chips = function (f, a, ctx) {
+    var box = el("div");
+    append(box, choiceGroup(f.options, a[f.id], true, function (v) { a[f.id] = v; save(); }, false));
+    if (f.other) {
+      var oid = ctx.step.id + "-" + f.id + "-other";
+      append(box, el("label", { class: "sr-only", for: oid }, "Something else"));
+      append(box, el("input", { type: "text", id: oid, placeholder: "Something else", value: a[f.id + "Other"] || "",
+        oninput: function (e) { a[f.id + "Other"] = e.target.value; save(); } }));
+    }
+    return qWrap(f, null, box);
+  };
+
+  R.pick = function (f, a, ctx) {
+    var box = el("div");
+    append(box, choiceGroup(f.options, a[f.id], f.multi !== false, function (v) { a[f.id] = v; save(); }, true));
+    if (f.other) {
+      var oid = ctx.step.id + "-" + f.id + "-other";
+      append(box, el("label", { class: "sr-only", for: oid }, "Something else"));
+      append(box, el("input", { type: "text", id: oid, placeholder: "Something else", value: a[f.id + "Other"] || "",
+        oninput: function (e) { a[f.id + "Other"] = e.target.value; save(); } }));
+    }
+    return qWrap(f, null, box);
+  };
+
+  R.areas = function (f, a, ctx) {
+    if (!a.areas || typeof a.areas !== "object") a.areas = {};
+    var box = el("div");
+    AREAS.forEach(function (ar) {
+      var id = ctx.step.id + "-area-" + ar.id;
+      append(box, el("div", { class: "area-block" },
+        el("h3", { class: "area-name" }, ar.name),
+        el("label", { class: "q-label", for: id }, ar.q),
+        el("span", { class: "q-hint" }, ctx.track === "young" ? ar.young : ar.adult),
+        textArea(id, a.areas[ar.id], function (v) { a.areas[ar.id] = v; save(); })));
+    });
+    return el("div", { class: "q" }, el("span", { class: "q-label" }, f.label), box);
+  };
+
+  R.kidAreas = function (f, a, ctx) {
+    if (!a.areas || typeof a.areas !== "object") a.areas = {};
+    var box = el("div");
+    KID_AREAS.forEach(function (ar) {
+      append(box, el("div", { class: "area-block" },
+        el("h3", { class: "area-name" }, ar.name),
+        choiceGroup(ar.options, a.areas[ar.id], true, function (v) { a.areas[ar.id] = v; save(); }, true)));
+    });
+    return el("div", { class: "q" }, el("span", { class: "q-label" }, f.label), box);
+  };
+
+  function goalTitle(g, i) { return (g.what && g.what.trim()) ? g.what.trim() : "Goal " + (i + 1); }
+
+  R.goals = function (f, a, ctx) {
+    if (!Array.isArray(a.goals)) a.goals = [];
+    if (!a.goals.length) a.goals.push({ id: uid() });
+    var list = el("div");
+    function draw() {
+      list.textContent = "";
+      a.goals.forEach(function (g, i) {
+        var p = ctx.step.id + "-g" + g.id + "-";
+        var areaSel = el("select", { id: p + "area", onchange: function (e) { g.area = e.target.value; save(); } },
+          el("option", { value: "" }, "Choose an area"),
+          AREAS.map(function (ar) { var o = el("option", { value: ar.id }, ar.name); if (g.area === ar.id) o.selected = true; return o; }));
+        var others = a.goals.filter(function (x) { return x.id !== g.id; });
+        var depSel = el("select", { id: p + "dep", onchange: function (e) { g.dependsOn = e.target.value; save(); } },
+          el("option", { value: "" }, "No, it can start on its own"),
+          others.map(function (x) { var o = el("option", { value: x.id, "data-goal": x.id }, "Yes: " + goalTitle(x, a.goals.indexOf(x))); if (g.dependsOn === x.id) o.selected = true; return o; }));
+        function inp(key, label, ph, type) {
+          var input = el("input", { type: type || "text", id: p + key, placeholder: ph || null, value: g[key] || "",
+            oninput: function (e) {
+              g[key] = e.target.value; save();
+              if (key === "what") {
+                Array.prototype.forEach.call(list.querySelectorAll('option[data-goal="' + g.id + '"]'), function (o) {
+                  o.textContent = "Yes: " + goalTitle(g, a.goals.indexOf(g));
+                });
+              }
+            } });
+          return el("div", { class: "q" }, el("label", { class: "q-label", for: p + key }, label), input);
+        }
+        function area(key, label, ph) {
+          return el("div", { class: "q" }, el("label", { class: "q-label", for: p + key }, label),
+            textArea(p + key, g[key], function (v) { g[key] = v; save(); }, ph, 2));
+        }
+        append(list, el("div", { class: "goal" },
+          el("div", { class: "goal-head" },
+            el("h3", {}, "Goal " + (i + 1)),
+            a.goals.length > 1 ? el("button", { type: "button", class: "btn btn-quiet", onclick: function () {
+              a.goals.splice(i, 1);
+              a.goals.forEach(function (x) { if (x.dependsOn === g.id) x.dependsOn = ""; });
+              save(); draw();
+            } }, icon("trash"), "Remove") : null),
+          el("div", { class: "q" }, el("label", { class: "q-label", for: p + "area" }, "Which area of life?"), areaSel),
+          inp("what", "What do I want to accomplish?", ctx.track === "young" ? "Finish the semester with a B average" : "Exercise four days a week"),
+          area("steps", "What steps must I take?"),
+          el("div", { class: "two-col" },
+            inp("resources", "What resources do I need?"),
+            inp("help", "Who can help me?")),
+          el("div", { class: "two-col" },
+            inp("start", "When will I start?", null, "date"),
+            inp("measure", "How will I measure progress?", "Check-ins logged each week")),
+          el("div", { class: "q" },
+            el("span", { class: "deeper" }, "Going deeper"),
+            el("label", { class: "q-label", for: p + "dep" }, "Does this goal depend on another one coming first?"),
+            el("span", { class: "q-hint" }, "Some goals have to wait for another. A budget comes before saving from every paycheck."),
+            depSel)));
+      });
+    }
+    draw();
+    var add = el("button", { type: "button", class: "btn add-row", onclick: function () { a.goals.push({ id: uid() }); save(); draw(); } }, icon("plus"), "Add another goal");
+    return el("div", { class: "q" }, el("span", { class: "q-label" }, f.label), f.hint ? el("span", { class: "q-hint" }, f.hint) : null, list, add);
+  };
+
+  R.kidGoals = function (f, a, ctx) {
+    if (!Array.isArray(a.goals)) a.goals = [];
+    if (!a.goals.length) a.goals.push({ id: uid() });
+    var visionPicks = [];
+    var v = ctx.person.answers && ctx.person.answers.vision && ctx.person.answers.vision.areas;
+    if (v) Object.keys(v).forEach(function (k) { if (Array.isArray(v[k])) visionPicks = visionPicks.concat(v[k]); });
+    var list = el("div");
+    function draw() {
+      list.textContent = "";
+      a.goals.forEach(function (g, i) {
+        var p = ctx.step.id + "-k" + g.id + "-";
+        var what = el("input", { type: "text", id: p + "what", placeholder: "Read for 20 minutes before bed", value: g.what || "",
+          oninput: function (e) { g.what = e.target.value; save(); } });
+        var quick = visionPicks.length ? el("div", { class: "chips" },
+          visionPicks.slice(0, 8).map(function (pk) {
+            return el("button", { type: "button", class: "chip", onclick: function () { g.what = pk; what.value = pk; save(); } }, pk);
+          })) : null;
+        append(list, el("div", { class: "goal" },
+          el("div", { class: "goal-head" },
+            el("h3", {}, "Goal " + (i + 1)),
+            a.goals.length > 1 ? el("button", { type: "button", class: "btn btn-quiet", onclick: function () { a.goals.splice(i, 1); save(); draw(); } }, icon("trash"), "Remove") : null),
+          el("div", { class: "q" }, el("label", { class: "q-label", for: p + "what" }, "My goal"),
+            quick ? el("span", { class: "q-hint" }, "Tap one of your picks, or write your own.") : null, quick, what),
+          el("div", { class: "q" }, el("label", { class: "q-label", for: p + "do" }, "What will I do?"),
+            el("input", { type: "text", id: p + "do", value: g.doIt || "", placeholder: "Read one chapter every night", oninput: function (e) { g.doIt = e.target.value; save(); } })),
+          el("div", { class: "q" }, el("span", { class: "q-label" }, "Who can help me?"),
+            choiceGroup(HELPERS, g.helpers, true, function (val) { g.helpers = val; save(); }, true)),
+          el("div", { class: "q" }, el("span", { class: "q-label" }, "When will I start?"),
+            choiceGroup(["This week", "Right after New Year’s Day", "This month"], g.when, false, function (val) { g.when = val; save(); }, true)),
+          el("div", { class: "q" }, el("span", { class: "q-label" }, "How will I know I’m doing it?"),
+            choiceGroup(["Sticker chart", "Check it off on this site", "Tell my family at dinner", "A grown-up checks with me"], g.track, false, function (val) { g.track = val; save(); }, true))));
+      });
+      add.hidden = a.goals.length >= 3;
+    }
+    var add = el("button", { type: "button", class: "btn add-row", onclick: function () { if (a.goals.length < 3) { a.goals.push({ id: uid() }); save(); draw(); } } }, icon("plus"), "Add another goal");
+    draw();
+    return el("div", { class: "q" }, el("span", { class: "q-label" }, f.label), list, add);
+  };
+
+  function goalsFrom(person) {
+    var p = person.answers && person.answers.plan;
+    return p && Array.isArray(p.goals) ? p.goals.filter(function (g) { return hasContent(g); }) : [];
+  }
+
+  R.actions = function (f, a, ctx) {
+    if (!a.actions || typeof a.actions !== "object") a.actions = {};
+    var goals = goalsFrom(ctx.person);
+    var box = el("div");
+    if (!goals.length) {
+      append(box, el("p", { class: "empty-note" }, "Your goals from Create a plan will show up here. "),
+        el("a", { href: "#/step/plan" }, "Go to Create a plan"));
+    }
+    goals.forEach(function (g, i) {
+      var act = a.actions[g.id] || (a.actions[g.id] = {});
+      var p = ctx.step.id + "-a" + g.id + "-";
+      append(box, el("div", { class: "goal" },
+        el("div", { class: "goal-head" }, el("h3", {}, goalTitle(g, i))),
+        el("div", { class: "two-col" },
+          el("div", { class: "q" }, el("label", { class: "q-label", for: p + "first" }, "First action this week"),
+            el("input", { type: "text", id: p + "first", value: act.first || "", oninput: function (e) { act.first = e.target.value; save(); } })),
+          el("div", { class: "q" }, el("label", { class: "q-label", for: p + "by" }, "Do it by"),
+            el("input", { type: "date", id: p + "by", value: act.by || "", oninput: function (e) { act.by = e.target.value; save(); } })))));
+    });
+    return el("div", { class: "q" }, el("span", { class: "q-label" }, f.label), box);
+  };
+
+  R.kidActions = function (f, a, ctx) {
+    if (!a.actions || typeof a.actions !== "object") a.actions = {};
+    var goals = goalsFrom(ctx.person);
+    var box = el("div");
+    if (!goals.length) {
+      append(box, el("p", { class: "empty-note" }, "Your goals from Make a plan will show up here. "),
+        el("a", { href: "#/step/plan" }, "Go to Make a plan"));
+    }
+    goals.forEach(function (g, i) {
+      var act = a.actions[g.id] || (a.actions[g.id] = {});
+      var id = ctx.step.id + "-ka" + g.id;
+      append(box, el("div", { class: "goal" },
+        el("div", { class: "goal-head" }, el("h3", {}, goalTitle(g, i))),
+        el("div", { class: "q" }, el("label", { class: "q-label", for: id }, "My first step"),
+          el("input", { type: "text", id: id, value: act.first || "", placeholder: "Pick out a book tonight", oninput: function (e) { act.first = e.target.value; save(); } })),
+        el("div", { class: "q" }, el("span", { class: "q-label" }, "When?"),
+          choiceGroup(["Today", "Tomorrow", "This weekend"], act.when, false, function (v) { act.when = v; save(); }, true))));
+    });
+    return el("div", { class: "q" }, el("span", { class: "q-label" }, f.label), box);
+  };
+
+  R.swaps = function (f, a, ctx) {
+    var list = ctx.track === "kid" ? SWAPS.kid : SWAPS.grown;
+    var chosen = Array.isArray(a.swaps) ? a.swaps.slice() : [];
+    var box = el("div", { role: "group" });
+    list.forEach(function (s) {
+      var on = chosen.indexOf(s.old) >= 0;
+      var b = el("button", { type: "button", class: "swap", "aria-pressed": on ? "true" : "false" },
+        el("span", { class: "box" }, icon("check")),
+        el("span", {},
+          el("span", { class: "old" }, el("span", { class: "sr-only" }, "Old thought: "), s.old),
+          el("span", { class: "new" }, el("span", { class: "sr-only" }, "New thought: "), s.nw)));
+      b.addEventListener("click", function () {
+        var idx = chosen.indexOf(s.old);
+        if (idx >= 0) chosen.splice(idx, 1); else chosen.push(s.old);
+        b.setAttribute("aria-pressed", idx >= 0 ? "false" : "true");
+        a.swaps = chosen.slice(); save();
+      });
+      append(box, b);
+    });
+    return qWrap(f, null, box);
+  };
+
+  R.pairs = function (f, a, ctx) {
+    var max = f.max || 3;
+    if (!Array.isArray(a.myPairs)) a.myPairs = [];
+    while (a.myPairs.length < max) a.myPairs.push({ old: "", nw: "" });
+    var box = el("div");
+    a.myPairs.slice(0, max).forEach(function (pr, i) {
+      var p = ctx.step.id + "-pair" + i + "-";
+      append(box, el("div", { class: "pair" },
+        el("div", {}, el("label", { class: "sr-only", for: p + "old" }, "Old thought " + (i + 1)),
+          el("input", { type: "text", id: p + "old", placeholder: i > 0 ? null : (ctx.track === "kid" ? "I’m bad at math." : "I always quit."), value: pr.old || "", oninput: function (e) { pr.old = e.target.value; save(); } })),
+        el("span", { class: "arrow", "aria-hidden": "true" }, icon("arrow-right")),
+        el("div", {}, el("label", { class: "sr-only", for: p + "new" }, "New truth " + (i + 1)),
+          el("input", { type: "text", id: p + "new", placeholder: i > 0 ? null : (ctx.track === "kid" ? "I get better every time I practice." : "I can finish what I start, one day at a time."), value: pr.nw || "", oninput: function (e) { pr.nw = e.target.value; save(); } }))));
+    });
+    return qWrap(f, null, box);
+  };
+
+  R.habits = function (f, a, ctx) {
+    if (!a.habits || typeof a.habits !== "object") a.habits = {};
+    var box = el("div");
+    HABIT_AREAS.forEach(function (ar) {
+      var h = a.habits[ar.id] || (a.habits[ar.id] = {});
+      var p = ctx.step.id + "-h" + ar.id + "-";
+      var freq = el("select", { id: p + "freq", onchange: function (e) { h.freq = e.target.value; save(); } },
+        ["", "Daily", "Weekdays", "3 times a week", "Weekly"].map(function (o) {
+          var opt = el("option", { value: o }, o || "How often?"); if (h.freq === o) opt.selected = true; return opt;
+        }));
+      append(box, el("div", { class: "habit-row" },
+        el("h3", { class: "area-name" }, ar.name),
+        el("div", { class: "q" }, el("label", { class: "q-label", for: p + "habit" }, "New habit"),
+          el("input", { type: "text", id: p + "habit", placeholder: ar.ph, value: h.habit || "", oninput: function (e) { h.habit = e.target.value; save(); } })),
+        el("div", { class: "two-col" },
+          el("div", { class: "q" }, el("label", { class: "q-label", for: p + "freq" }, "How often"), freq),
+          el("div", { class: "q" }, el("label", { class: "q-label", for: p + "when" }, "When or after what?"),
+            el("input", { type: "text", id: p + "when", placeholder: "After my morning coffee", value: h.when || "", oninput: function (e) { h.when = e.target.value; save(); } })))));
+    });
+    return el("div", { class: "q" }, el("span", { class: "q-label" }, f.label), f.hint ? el("span", { class: "q-hint" }, f.hint) : null, box);
+  };
+
+  R.people = function (f, a, ctx) {
+    if (!a.roles || typeof a.roles !== "object") a.roles = {};
+    var box = el("div", { class: "two-col" });
+    f.roles.forEach(function (r, i) {
+      var id = ctx.step.id + "-role" + i;
+      append(box, el("div", { class: "q" }, el("label", { class: "q-label", for: id }, r),
+        el("input", { type: "text", id: id, placeholder: "Who?", value: a.roles[r] || "", oninput: function (e) { a.roles[r] = e.target.value; save(); } })));
+    });
+    return el("div", { class: "q" }, el("span", { class: "q-label" }, f.label), box);
+  };
+
+  /* ---------- Step page ---------- */
+  function renderStep(person, stepId) {
+    var idx = STEPS.findIndex(function (s) { return s.id === stepId; });
+    if (idx < 0) { location.hash = "#/steps"; return; }
+    var s = STEPS[idx];
+    var kid = person.track === "kid";
+    var a = stepAnswers(person, s.id);
+    var ctx = { step: s, person: person, track: person.track };
+    document.body.dataset.track = person.track;
+    renderTop(person);
+    app.textContent = "";
+    append(app, storageBanner());
+
+    var page = el("article", { class: "step", style: kid ? "--jewel:" + JEWELS[idx] : null });
+    append(page, el("a", { class: "btn btn-quiet back", href: "#/steps" }, icon("arrow-left"), "All steps"));
+    append(page, el("header", { class: "step-head" },
+      el("span", { class: "step-mark", "aria-hidden": "true" }, s.roman),
+      el("div", {},
+        el("h1", {}, kid ? s.kidTitle : s.title),
+        el("p", { class: "sub" }, "Step " + (idx + 1) + " of 8. " + (kid ? s.kidSub : s.sub)))));
+    append(page, el("p", { class: "idea" }, kid ? s.kidIdea : s.idea));
+
+    var verses = el("div", { class: "verses" });
+    s.verses.forEach(function (ref) {
+      append(verses, el("figure", { class: "verse", style: "margin:0" },
+        el("blockquote", {}, VERSES[ref]),
+        el("cite", {}, ref + " (WEB)"),
+        kid && s.meaning[ref] ? el("p", { class: "meaning" }, el("strong", {}, "What it means: "), s.meaning[ref]) : null));
+    });
+    append(page, verses);
+    if (kid) {
+      append(page, el("aside", { class: "helper" }, icon("heart-handshake"),
+        el("div", {}, el("strong", {}, "For the grown-up helping"), s.helper)));
+    }
+    append(page, el("hr", { class: "divider" }));
+
+    var form = el("div", { class: "answers" });
+    (s.fields[person.track] || []).forEach(function (f) {
+      var r = R[f.type];
+      if (r) append(form, r(f, a, ctx));
+    });
+    append(page, form);
+
+    if (!person.done) person.done = {};
+    var isDone = !!person.done[s.id];
+    var finishBtn = el("button", { type: "button", class: isDone ? "btn" : "btn btn-gold", onclick: function () {
+      person.done[s.id] = !person.done[s.id];
+      saveNow();
+      if (person.done[s.id]) {
+        var allDone = doneCount(person) === 8;
+        if (allDone) justFinished = true;
+        if (kid) celebrate(s, allDone);
+        else if (allDone) { location.hash = "#/summary"; return; }
+        else toast("Step complete");
+      }
+      renderStep(person, s.id);
+      var f = document.querySelector(".finish button");
+      if (f) f.focus();
+    } }, isDone ? [icon("check"), kid ? "Finished. Tap to undo" : "Completed. Mark as not done"] : [icon("check"), kid ? "I finished this step" : "Mark this step complete"]);
+    append(page, el("div", { class: "finish" },
+      el("span", { class: "saved", role: "status" }, icon("device-floppy"), el("span", { id: "savedText" }, storageOK ? "Saved on this device" : "Not saving in this browser")),
+      finishBtn));
+
+    var prev = STEPS[idx - 1], next = STEPS[idx + 1];
+    append(page, el("nav", { class: "step-nav", "aria-label": "Other steps" },
+      prev ? el("a", { class: "btn btn-quiet", href: "#/step/" + prev.id }, icon("chevron-left"), kid ? prev.kidTitle : prev.title) : el("span"),
+      next ? el("a", { class: "btn btn-quiet", href: "#/step/" + next.id }, kid ? next.kidTitle : next.title, icon("chevron-right")) : el("a", { class: "btn btn-quiet", href: "#/steps" }, "All steps", icon("chevron-right"))));
+    append(app, page);
+  }
+
+  function celebrate(s, final) {
+    var close = el("button", { type: "button", class: "btn btn-gold" }, final ? "See my certificate" : "Keep going");
+    var overlay = el("div", { class: "celebrate", role: "dialog", "aria-modal": "true", "aria-labelledby": "celebrateTitle" },
+      el("div", { class: "celebrate-card" },
+        el("div", { class: "big-badge" }, icon(s.badge.icon)),
+        el("h2", { id: "celebrateTitle" }, final ? "All eight badges" : "You earned a badge"),
+        el("p", {}, s.badge.name),
+        close));
+    function done() {
+      overlay.remove(); document.removeEventListener("keydown", onKey);
+      if (final) location.hash = "#/summary";
+    }
+    function onKey(e) { if (e.key === "Escape") done(); }
+    close.addEventListener("click", done);
+    overlay.addEventListener("click", function (e) { if (e.target === overlay) done(); });
+    document.addEventListener("keydown", onKey);
+    document.body.appendChild(overlay);
+    setTimeout(function () { close.focus(); }, 50);
+  }
+
+  /* ---------- Vision summary ---------- */
+  var justFinished = false;
+
+  var SUMMARY_SECTIONS = {
+    grown: [
+      { id: "leading", title: "Where God is leading me", on: true },
+      { id: "areas", title: "What 2027 looks like", on: true },
+      { id: "goals", title: "My goals", on: true },
+      { id: "habits", title: "Habits I’m building", on: true },
+      { id: "thinking", title: "Thoughts I’m replacing", on: true },
+      { id: "putting", title: "What I’m putting down", on: false },
+      { id: "people", title: "My people", on: true },
+      { id: "prayer", title: "My prayer for 2027", on: false }
+    ],
+    kid: [
+      { id: "helpWith", title: "I want God to help me", on: true },
+      { id: "areas", title: "My best year", on: true },
+      { id: "goals", title: "My goals", on: true },
+      { id: "habits", title: "My habits", on: true },
+      { id: "swaps", title: "My brain swaps", on: true },
+      { id: "inTheWay", title: "What I’m putting down", on: false },
+      { id: "team", title: "My team", on: true },
+      { id: "prayer", title: "My prayer", on: true }
+    ]
+  };
+
+  function A(person, stepId) { return (person.answers && person.answers[stepId]) || {}; }
+  function txt(v) { return typeof v === "string" ? v.trim() : ""; }
+  function arr(v) {
+    if (Array.isArray(v)) return v.filter(function (x) { return typeof x === "string" && x.trim(); });
+    return typeof v === "string" && v.trim() ? [v.trim()] : [];
+  }
+  function fmtDate(v) {
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(v || "")) return "";
+    return new Date(v + "T00:00:00").toLocaleDateString(undefined, { month: "long", day: "numeric", year: "numeric" });
+  }
+  function areaName(id) { var a = AREAS.find(function (x) { return x.id === id; }); return a ? a.name : ""; }
+  function orderGoals(goals) {
+    var byId = {}, out = [], seen = {}, visiting = {};
+    goals.forEach(function (g) { byId[g.id] = g; });
+    function visit(g) {
+      if (seen[g.id] || visiting[g.id]) return;
+      visiting[g.id] = true;
+      if (g.dependsOn && byId[g.dependsOn]) visit(byId[g.dependsOn]);
+      visiting[g.id] = false; seen[g.id] = true; out.push(g);
+    }
+    goals.forEach(visit);
+    return out;
+  }
+  function section(title, body) { return el("section", { class: "sum-section" }, el("h2", {}, title), body); }
+  function kv(k, v) { return el("div", { class: "sum-item" }, el("span", { class: "k" }, k), el("span", { class: "v" }, v)); }
+  function chipList(list) { return el("div", { class: "sum-chips" }, list.map(function (x) { return el("span", { class: "sum-chip" }, x); })); }
+  function lower(list) { return list.join(", ").toLowerCase(); }
+
+  var BUILD = {
+    leading: function (p) {
+      var a = A(p, "ask");
+      var items = [["Change", a.change], ["Develop", a.develop], ["Grow", a.grow], ["My assignment", a.assignment]]
+        .filter(function (x) { return txt(x[1]); });
+      return items.length ? el("div", { class: "sum-grid" }, items.map(function (x) { return kv(x[0], txt(x[1])); })) : null;
+    },
+    areas: function (p) {
+      var v = A(p, "vision").areas || {};
+      if (p.track === "kid") {
+        var rows = KID_AREAS.filter(function (ar) { return arr(v[ar.id]).length; });
+        return rows.length ? el("div", { class: "sum-grid" }, rows.map(function (ar) { return kv(ar.name, arr(v[ar.id]).join(", ")); })) : null;
+      }
+      var filled = AREAS.filter(function (ar) { return txt(v[ar.id]); });
+      return filled.length ? el("div", { class: "sum-grid" }, filled.map(function (ar) { return kv(ar.name, txt(v[ar.id])); })) : null;
+    },
+    goals: function (p) {
+      var goals = goalsFrom(p);
+      if (!goals.length) return null;
+      var kid = p.track === "kid";
+      var acts = A(p, "act").actions || {};
+      var titles = {};
+      goals.forEach(function (g, i) { titles[g.id] = goalTitle(g, i); });
+      return el("div", {}, orderGoals(goals).map(function (g) {
+        var act = acts[g.id] || {};
+        var rows = [];
+        if (kid) {
+          if (txt(g.doIt)) rows.push(["What I’ll do", txt(g.doIt)]);
+          if (txt(act.first)) rows.push(["First step", txt(act.first) + (txt(act.when) ? " (" + act.when.toLowerCase() + ")" : "")]);
+          if (arr(g.helpers).length) rows.push(["Who helps me", arr(g.helpers).join(", ")]);
+          if (txt(g.when)) rows.push(["Starting", txt(g.when)]);
+          if (txt(g.track)) rows.push(["How I’ll know", txt(g.track)]);
+        } else {
+          if (txt(act.first)) rows.push(["First action", txt(act.first) + (fmtDate(act.by) ? ", by " + fmtDate(act.by) : "")]);
+          if (txt(g.steps)) rows.push(["Steps", txt(g.steps)]);
+          if (txt(g.resources)) rows.push(["Resources", txt(g.resources)]);
+          if (txt(g.help)) rows.push(["Help from", txt(g.help)]);
+          if (txt(g.measure)) rows.push(["Measured by", txt(g.measure)]);
+          if (g.dependsOn && titles[g.dependsOn]) rows.push(["Starts after", titles[g.dependsOn]]);
+        }
+        var bits = [];
+        if (!kid && areaName(g.area)) bits.push(areaName(g.area) + " goal");
+        if (!kid && fmtDate(g.start)) bits.push("starting " + fmtDate(g.start));
+        var meta = bits.join(", ");
+        if (meta) meta = meta.charAt(0).toUpperCase() + meta.slice(1);
+        return el("div", { class: "sum-goal" },
+          el("h3", {}, titles[g.id]),
+          meta ? el("p", { class: "meta" }, meta) : null,
+          rows.length ? el("dl", {}, rows.map(function (r) { return [el("dt", {}, r[0]), el("dd", {}, r[1])]; })) : null);
+      }));
+    },
+    habits: function (p) {
+      if (p.track === "kid") {
+        var hs = arr(A(p, "habits").kidHabits);
+        if (!hs.length) return null;
+        var t = txt(A(p, "habits").bestTime);
+        return el("div", {}, chipList(hs), t ? el("p", { class: "sum-note" }, "Best time: " + t.toLowerCase()) : null);
+      }
+      var h = A(p, "habits").habits || {};
+      var rows = HABIT_AREAS.filter(function (ar) { return h[ar.id] && txt(h[ar.id].habit); });
+      if (!rows.length) return null;
+      return el("div", { class: "sum-rows" }, rows.map(function (ar) {
+        var x = h[ar.id];
+        var w = txt(x.when);
+        if (/^(After|Before|At|In|On|During|When|While|Every|Right|First|With|Once|Each)\b/.test(w)) w = w.charAt(0).toLowerCase() + w.slice(1);
+        var detail = [txt(x.freq), w].filter(Boolean).join(", ");
+        return el("div", { class: "sum-row" }, el("span", { class: "k" }, ar.name),
+          el("span", {}, txt(x.habit), detail ? el("span", { class: "d" }, detail) : null));
+      }));
+    },
+    thinking: function (p) {
+      var m = A(p, "mind");
+      var list = p.track === "kid" ? SWAPS.kid : SWAPS.grown;
+      var chosen = arr(m.swaps);
+      var items = list.filter(function (x) { return chosen.indexOf(x.old) >= 0; }).map(function (x) { return [x.old, x.nw]; });
+      (Array.isArray(m.myPairs) ? m.myPairs : []).forEach(function (pr) { if (pr && txt(pr.nw)) items.push([txt(pr.old), txt(pr.nw)]); });
+      if (!items.length) return null;
+      return el("div", { class: "sum-grid" }, items.map(function (x) {
+        return el("div", { class: "sum-swap" },
+          x[0] ? el("span", { class: "old" }, el("span", { class: "sr-only" }, "Old thought: "), x[0]) : null,
+          el("span", { class: "new" }, x[1]));
+      }));
+    },
+    putting: function (p) {
+      var o = A(p, "obstacles");
+      var list = arr(o.holding);
+      if (txt(o.holdingOther)) list.push(txt(o.holdingOther));
+      var put = txt(o.putDown);
+      if (!list.length && !put) return null;
+      return el("div", {}, list.length ? chipList(list) : null, put ? el("p", { style: "margin-top:12px; white-space:pre-line" }, put) : null);
+    },
+    inTheWay: function (p) {
+      var o = A(p, "obstacles");
+      var list = arr(o.inTheWay);
+      if (txt(o.inTheWayOther)) list.push(txt(o.inTheWayOther));
+      var inst = arr(o.instead);
+      if (!list.length && !inst.length) return null;
+      return el("div", { class: "sum-grid" },
+        list.length ? kv("Putting down", list.join(", ")) : null,
+        inst.length ? kv("Instead I’ll", lower(inst)) : null);
+    },
+    people: function (p) {
+      var a = A(p, "people");
+      var items = [];
+      if (txt(a.partner)) items.push(kv("Accountability partner", txt(a.partner)));
+      var roles = a.roles || {};
+      Object.keys(roles).forEach(function (r) {
+        if (!txt(roles[r])) return;
+        var mine = r.replace(/you’re/g, "I’m").replace(/\byour\b/g, "my").replace(/\byou\b/g, "me");
+        items.push(kv(mine, txt(roles[r])));
+      });
+      if (txt(a.mentors)) items.push(kv("Learning from", txt(a.mentors)));
+      return items.length ? el("div", { class: "sum-grid" }, items) : null;
+    },
+    team: function (p) {
+      var a = A(p, "people");
+      var t = arr(a.team), names = txt(a.teamNames), mate = arr(a.teammate);
+      if (!t.length && !names && !mate.length) return null;
+      return el("div", {}, t.length ? chipList(t) : null,
+        names ? el("p", { style: "margin-top:12px; white-space:pre-line" }, names) : null,
+        mate.length ? el("p", { class: "sum-note" }, "How I’ll be a good teammate: " + lower(mate)) : null);
+    },
+    prayer: function (p) {
+      var t = txt(A(p, "ask").prayer);
+      return t ? el("p", { class: "sum-prayer" }, t) : null;
+    },
+    helpWith: function (p) {
+      var a = A(p, "ask");
+      var l = arr(a.helpWith);
+      if (txt(a.helpWithOther)) l.push(txt(a.helpWithOther));
+      return l.length ? chipList(l) : null;
+    }
+  };
+  BUILD.swaps = BUILD.thinking;
+
+  function renderSummary(person) {
+    var kid = person.track === "kid";
+    var defs = kid ? SUMMARY_SECTIONS.kid : SUMMARY_SECTIONS.grown;
+    if (!person.summary || typeof person.summary !== "object") person.summary = {};
+    if (!person.summary.sections || typeof person.summary.sections !== "object") person.summary.sections = {};
+    var prefs = person.summary.sections;
+    function isOn(d) { return prefs.hasOwnProperty(d.id) ? !!prefs[d.id] : d.on; }
+
+    document.body.dataset.track = person.track;
+    renderTop(person);
+    app.textContent = "";
+    append(app, storageBanner());
+    var wrap = el("div", { class: "summary" });
+    var done = doneCount(person);
+
+    append(wrap, el("div", { class: "summary-bar no-print" },
+      el("a", { class: "btn btn-quiet", href: "#/steps" }, icon("arrow-left"), "All steps"),
+      el("button", { type: "button", class: "btn btn-gold", onclick: function () { window.print(); } }, icon("printer"), "Print or save as PDF")));
+    if (justFinished) {
+      justFinished = false;
+      append(wrap, el("p", { class: "finished-banner no-print", role: "status" },
+        kid ? "You finished all eight steps. Here’s your certificate." : "All eight steps are done. Here’s your vision for 2027."));
+    } else if (done < 8) {
+      append(wrap, el("p", { class: "sum-note no-print", style: "margin:0 0 18px" },
+        "You’ve finished " + done + " of 8 steps. This page fills in as you answer."));
+    }
+
+    var available = defs.map(function (d) { return { d: d, node: BUILD[d.id](person) }; })
+      .filter(function (b) { return b.node; });
+    var body = el("div");
+    function drawSheet() {
+      body.textContent = "";
+      available.forEach(function (b) { if (isOn(b.d)) append(body, section(b.d.title, b.node)); });
+      if (!body.children.length) {
+        append(body, el("p", { class: "sum-note", style: "text-align:center; margin-top:30px" }, "Nothing to show yet. Answer a few steps and come back."));
+      }
+    }
+
+    if (available.length) {
+      var list = el("div", { class: "include-list" });
+      available.forEach(function (b) {
+        var cb = el("input", { type: "checkbox" });
+        cb.checked = isOn(b.d);
+        cb.addEventListener("change", function () { prefs[b.d.id] = cb.checked; save(); drawSheet(); });
+        append(list, el("label", {}, cb, b.d.title));
+      });
+      append(wrap, el("details", { class: "include no-print" },
+        el("summary", {}, icon("adjustments-horizontal"), "Choose what to include"),
+        el("p", { class: "sum-note" }, "Private sections start hidden. Turn on anything you want on your printout."),
+        list));
+    }
+
+    var head = el("header", { class: "sheet-head" },
+      el("p", { class: "year" }, "2027"),
+      el("h1", {}, person.name + (kid ? "’s adventure" : "’s vision")));
+    if (kid) {
+      var shelf = el("div", { class: "badge-shelf", style: "justify-content:center", role: "img", "aria-label": done + " of 8 badges earned" });
+      STEPS.forEach(function (st) {
+        var e = person.done && person.done[st.id];
+        append(shelf, el("span", { class: "badge" + (e ? " earned" : ""), title: e ? st.badge.name : "Not earned yet" }, icon(e ? st.badge.icon : "star")));
+      });
+      append(head, shelf);
+      var dream = txt(A(person, "vision").dream);
+      if (dream) append(head, el("p", { class: "statement" }, "My big dream: " + dream));
+    } else {
+      var stmt = txt(A(person, "vision").statement);
+      append(head, stmt ? el("p", { class: "statement" }, stmt)
+        : el("p", { class: "statement empty no-print" }, "Your one-sentence vision goes here. ", el("a", { href: "#/step/vision" }, "Write it in Write the vision")));
+    }
+    append(head, el("p", { class: "sheet-verse" }, "“Write the vision, and make it plain on tablets.” Habakkuk 2:2 (WEB)"));
+
+    drawSheet();
+    append(wrap, el("article", { class: "sheet" }, head, body));
+    append(app, wrap);
+  }
+
+  /* ---------- Routing ---------- */
+  function route() {
+    var h = location.hash || "";
+    var person = current();
+    var m = h.match(/^#\/step\/([a-z]+)$/);
+    if (!person || h === "#/people" || h === "" || h === "#") {
+      if (person && (h === "" || h === "#")) { location.replace("#/steps"); return; }
+      renderPeople();
+    } else if (h === "#/summary") {
+      renderSummary(person);
+    } else if (m) {
+      renderStep(person, m[1]);
+    } else {
+      renderSteps(person);
+    }
+    window.scrollTo(0, 0);
+    app.focus({ preventScroll: true });
+  }
+
+  load();
+  window.addEventListener("hashchange", route);
+  route();
+})();
+</script>
+</body>
+</html>

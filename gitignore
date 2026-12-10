@@ -1,0 +1,11 @@
+# Operating system clutter
+.DS_Store
+Thumbs.db
+
+# Logs, packages, and local secrets
+*.log
+node_modules/
+.env
+
+# Family answer backups from the site's Export button. Never commit these.
+new-you-2027-backup-*.json
